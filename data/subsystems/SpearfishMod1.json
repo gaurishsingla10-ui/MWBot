@@ -1,0 +1,508 @@
+{
+    "name": "Spearfish Mod1",
+    "id": "SpearfishMod1",
+    "description": "The result of the United Kingdom torpedo advancement program. The Spearfish's homing, warhead and fuelling systems were upgraded, which led to faster acceleration and ability to ignore torpedo decoys. Deals area damage in a big radius.",
+    "subsystemTypeInt": 5,
+    "itemClassInt": 7,
+    "subsystemTypeString": "Torpedo",
+    "subsystemTypeStringPlural": "Torpedoes",
+    "subsystemTypeSlug": "torpedo",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": null,
+    "subclassTypeString": null,
+    "subclassTypeSlug": null,
+    "isAircraftModule": false,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": true,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": false,
+    "isAlpha": false,
+    "hidden": false,
+    "allowed": true,
+    "canTargetSlug": [
+        "surface",
+        "underwater"
+    ],
+    "canTargetString": [
+        "Surface",
+        "Underwater"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 3,
+    "rarityTypeString": "Epic",
+    "rarityTypeSlug": "epic",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 2,
+    "tierString": "III",
+    "tierSlug": "3",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": true,
+    "underwaterLaunchString": "Yes",
+    "slug": "spearfish-mod1",
+    "icon": "Spearfish",
+    "transparentImageUrl": "/images/sprites-2024-transparent/Spearfish.webp?v=9344f15d",
+    "flagUrl": "/images/flags-4x/UnitedKingdom_Thumbnail.png",
+    "countryString": "United Kingdom",
+    "imageUrl": "/sprites-4x/Spearfish.png",
+    "countrySlug": "united-kingdom",
+    "compositeSquareImageUrl": "images/subsystem-square-composite/SpearfishMod1.jpeg?v=84ed5a58",
+    "compositeImageUrl": "images/subsystem-composite/SpearfishMod1.jpeg?v=da078275",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/SpearfishMod1.jpeg?v=da078275"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/SpearfishMod1.jpeg?v=84ed5a58"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/Spearfish.webp?v=9344f15d"
+    },
+    "keywords": null,
+    "weapons": [
+        {
+            "id": "SpearfishMod1",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 9.333333333333332,
+                        "formatted": "9.33"
+                    },
+                    "max": {
+                        "raw": 12.133333333333333,
+                        "formatted": "12.13"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 5000,
+                        "formatted": "5 000"
+                    },
+                    "max": {
+                        "raw": 5000,
+                        "formatted": "5 000"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0.6666666666666665,
+                        "formatted": "0.67"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0.6666666666666665,
+                        "formatted": "0.67"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 21000,
+                        "formatted": "21 000"
+                    },
+                    "max": {
+                        "raw": 27300,
+                        "formatted": "27 300"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 21000,
+                        "formatted": "21 000"
+                    },
+                    "max": {
+                        "raw": 27300,
+                        "formatted": "27 300"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 15,
+                        "formatted": "15"
+                    },
+                    "max": {
+                        "raw": 10.5,
+                        "formatted": "10.5"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 116.6306694,
+                        "formatted": "116.63"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 116.6306694,
+                        "formatted": "116.63"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 9.71922245,
+                        "formatted": "9.72"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 9.71922245,
+                        "formatted": "9.72"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 10,
+                        "formatted": "10"
+                    },
+                    "max": {
+                        "raw": 10,
+                        "formatted": "10"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": 19000,
+                        "formatted": "19 000"
+                    },
+                    "max": {
+                        "raw": 19000,
+                        "formatted": "19 000"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 30,
+                        "formatted": "30"
+                    },
+                    "max": {
+                        "raw": 30,
+                        "formatted": "30"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 2.5,
+                        "formatted": "2.5"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 2.5,
+                        "formatted": "2.5"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 14,
+                        "formatted": "14"
+                    },
+                    "max": {
+                        "raw": 21,
+                        "formatted": "21"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 104000,
+                        "formatted": "104 000"
+                    },
+                    "max": {
+                        "raw": 184571.42857142858,
+                        "formatted": "184 571"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 26000,
+                        "formatted": "26 000"
+                    },
+                    "max": {
+                        "raw": 32300,
+                        "formatted": "32 300"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 364000,
+                        "formatted": "364 000"
+                    },
+                    "max": {
+                        "raw": 364000,
+                        "formatted": "364 000"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 195,
+                        "formatted": "195"
+                    },
+                    "max": {
+                        "raw": 195,
+                        "formatted": "195"
+                    }
+                }
+            },
+            "lockTimeMax": 2.5,
+            "susceptibleToCountermeasuresBoolean": false,
+            "susceptibleToCountermeasuresString": "No",
+            "burstDamageInt": 26000,
+            "burstDamageString": "26 000",
+            "dpm": 104000
+        }
+    ],
+    "subsystemTypeStringSecondary": null,
+    "totalDpm": 104000,
+    "totalDpmString": "104 000",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 26000,
+                "formatted": "26 000"
+            },
+            "max": {
+                "raw": 32300,
+                "formatted": "32 300"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 364000,
+                "formatted": "364 000"
+            }
+        }
+    },
+    "hash": "4sdvgfv9",
+    "url": "spearfish-mod1-4sdvgfv9",
+    "fullUrl": "/modules/torpedo/spearfish-mod1-4sdvgfv9",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": 1750,
+    "sellPriceValueString": "1 750",
+    "sellPriceUnitString": "Gold",
+    "sellPriceUnitSlug": "gold",
+    "i18n": {
+        "name": {
+            "zh-hans": "旗鱼Mod1",
+            "zh-hant": "旗魚Mod1"
+        },
+        "description": {
+            "zh-hans": "英国鱼雷升级计划成果——旗鱼鱼雷的自导系统、战斗部和燃料均进行了升级，使其加速更快，并能够无视鱼雷诱饵。该鱼雷能够对大范围区域造成伤害。",
+            "zh-hant": "英國魚雷升級計畫成果——旗魚魚雷的自導系統、戰鬥部和燃料均進行了升級，使其加速更快，並能夠忽略魚雷誘餌。該魚雷能夠對大範圍區域造成傷害。",
+            "id": "Hasil dari program pengembangan torpedo Inggris. Sistem pemandu, hulu ledak, dan sistem bahan bakar Spearfish ditingkatkan, yang menghasilkan akselerasi lebih cepat dan kemampuan mengabaikan umpan torpedo. Menimbulkan kerusakan area dalam radius besar.",
+            "ru": "Результат программы усовершенствования торпед Великобритании. Системы самонаведения, боеголовка и баки Spearfish были модернизированы, что привело к увеличению скорости и способности игнорировать ловушки для торпед. Наносит урон по площади в большом радиусе.",
+            "ko": "영국 해군의 어뢰 고도화 프로젝트의 결실. Spearfish 의 추적, 탄두, 추진 시스템 모두 개선되었으며, 어뢰 기만체를 무시하면서 빠른 속도로 표적에 접근한다. 광범위한 광역 데미지를 끼친다.",
+            "ja": "イギリスの魚雷技術向上計画の成果として誕生した兵器。スピアフィッシュは誘導装置、弾頭、燃料システムが強化されており、加速性能が向上したほか、魚雷デコイを無視して命中できる能力を備える。広範囲にわたる範囲ダメージを与える。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [],
+    "shipsWithSubsystem": [],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": true,
+    "obtainViaSlug": [
+        "market",
+        "battlepass"
+    ],
+    "obtainViaString": [
+        "Market",
+        "Battle Pass"
+    ],
+    "_obtainVia": [
+        {
+            "slug": "market",
+            "string": "Market"
+        }
+    ],
+    "addedTimestamp": 1751328001
+}

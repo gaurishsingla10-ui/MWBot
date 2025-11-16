@@ -1,0 +1,500 @@
+{
+    "name": "Type 42 (40 mm)",
+    "id": "Helicopter_OH2BShuriken_Type42",
+    "description": "A Japanese twin automatic 40 mm grenade launcher. Capable of dealing substantial damage to surface and underwater targets with high accuracy.",
+    "subsystemTypeInt": 1,
+    "itemClassInt": 1,
+    "subsystemTypeString": "Cannon",
+    "subsystemTypeStringPlural": "Cannons",
+    "subsystemTypeSlug": "cannon",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": null,
+    "subclassTypeString": null,
+    "subclassTypeSlug": null,
+    "isAircraftModule": true,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": true,
+    "isAlpha": false,
+    "hidden": true,
+    "allowed": false,
+    "canTargetSlug": [
+        "surface",
+        "underwater"
+    ],
+    "canTargetString": [
+        "Surface",
+        "Underwater"
+    ],
+    "hasInfiniteAmmo": true,
+    "rarityTypeInt": 1,
+    "rarityTypeString": "Enhanced",
+    "rarityTypeSlug": "enhanced",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 2,
+    "tierString": "III",
+    "tierSlug": "3",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "type-42-40-mm",
+    "icon": "Helicopter_OH2BShuriken_Type42",
+    "transparentImageUrl": "/images/sprites-2024-transparent/Helicopter_OH2BShuriken_Type42.webp?v=4297763f",
+    "flagUrl": "",
+    "countryString": null,
+    "imageUrl": "/sprites-4x/Helicopter_OH2BShuriken_Type42.png",
+    "countrySlug": null,
+    "compositeSquareImageUrl": "images/subsystem-square-composite/Helicopter_OH2BShuriken_Type42.jpeg?v=0c9463db",
+    "compositeImageUrl": "images/subsystem-composite/Helicopter_OH2BShuriken_Type42.jpeg?v=5e9d3c18",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/Helicopter_OH2BShuriken_Type42.jpeg?v=5e9d3c18"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/Helicopter_OH2BShuriken_Type42.jpeg?v=0c9463db"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/Helicopter_OH2BShuriken_Type42.webp?v=4297763f"
+    },
+    "keywords": null,
+    "weapons": [
+        {
+            "id": "Helicopter_OH2BShuriken_Type42",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 3.333333333333333,
+                        "formatted": "3.33"
+                    },
+                    "max": {
+                        "raw": 3.333333333333333,
+                        "formatted": "3.33"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 2,
+                        "formatted": "2"
+                    },
+                    "max": {
+                        "raw": 2,
+                        "formatted": "2"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 20,
+                        "formatted": "20"
+                    },
+                    "max": {
+                        "raw": 20,
+                        "formatted": "20"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0.23,
+                        "formatted": "0.23"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.23,
+                        "formatted": "0.23"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": "Semi-automatic",
+                        "formatted": "Semi-automatic"
+                    },
+                    "max": {
+                        "raw": "Semi-automatic",
+                        "formatted": "Semi-automatic"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0.2,
+                        "formatted": 20
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0.2,
+                        "formatted": 20
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 75,
+                        "formatted": "75"
+                    },
+                    "max": {
+                        "raw": 75,
+                        "formatted": "75"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0.1,
+                        "formatted": "0.1"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0.1,
+                        "formatted": "0.1"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 750,
+                        "formatted": "750"
+                    },
+                    "max": {
+                        "raw": 750,
+                        "formatted": "750"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 825,
+                        "formatted": "825"
+                    },
+                    "max": {
+                        "raw": 825,
+                        "formatted": "825"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 9,
+                        "formatted": "9"
+                    },
+                    "max": {
+                        "raw": 9,
+                        "formatted": "9"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 680.3455715,
+                        "formatted": "680.35"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 680.3455715,
+                        "formatted": "680.35"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 680.3455715,
+                        "formatted": "680.35"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 680.3455715,
+                        "formatted": "680.35"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 100,
+                        "formatted": "100"
+                    },
+                    "max": {
+                        "raw": 100,
+                        "formatted": "100"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 18,
+                        "formatted": "18"
+                    },
+                    "max": {
+                        "raw": 18,
+                        "formatted": "18"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 20,
+                        "formatted": "20"
+                    },
+                    "max": {
+                        "raw": 20,
+                        "formatted": "20"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 158823.5294117647,
+                        "formatted": "158 824"
+                    },
+                    "max": {
+                        "raw": 158823.5294117647,
+                        "formatted": "158 824"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 4.6000000000000005,
+                        "formatted": "4.6"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 4.6000000000000005,
+                        "formatted": "4.6"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 36000,
+                        "formatted": "36 000"
+                    },
+                    "max": {
+                        "raw": 36000,
+                        "formatted": "36 000"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 720000,
+                        "formatted": "720 000"
+                    },
+                    "max": {
+                        "raw": 720000,
+                        "formatted": "720 000"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 263,
+                        "formatted": "263"
+                    },
+                    "max": {
+                        "raw": 263,
+                        "formatted": "263"
+                    }
+                }
+            },
+            "lockTimeMax": 0,
+            "susceptibleToCountermeasuresBoolean": false,
+            "susceptibleToCountermeasuresString": "No",
+            "burstDamageInt": 36000,
+            "burstDamageString": "36 000",
+            "dpm": 158823.5294117647
+        }
+    ],
+    "subsystemTypeStringSecondary": "Cannon",
+    "totalDpm": 158823.5294117647,
+    "totalDpmString": "158 824",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 36000,
+                "formatted": "36 000"
+            },
+            "max": {
+                "raw": 36000,
+                "formatted": "36 000"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 720000,
+                "formatted": "720 000"
+            }
+        }
+    },
+    "hash": "2oqigevf",
+    "url": "type-42-40-mm-2oqigevf",
+    "fullUrl": "/modules/cannon/type-42-40-mm-2oqigevf",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": null,
+    "sellPriceValueString": null,
+    "sellPriceUnitString": null,
+    "sellPriceUnitSlug": null,
+    "i18n": {
+        "name": {
+            "zh-hans": "42式(40 mm)",
+            "zh-hant": "42式(40 mm)",
+            "ru": "Type 42 (40 мм)"
+        },
+        "description": {
+            "zh-hans": "日本双联40毫米自动榴弹航炮。能够以高精度对水面及水下目标造成重大伤害。",
+            "zh-hant": "日本雙聯40公厘自動榴彈航砲。能夠以高精度對水面及水下目標造成重大傷害。",
+            "id": "Peluncur granat kembar otomatis 40 mm dari Jepang. Mampu memberikan kerusakan substansial pada target permukaan dan bawah air dengan akurasi tinggi.",
+            "ru": "Японский спаренный автоматический 40 мм гранатомет. Способен наносить существенный урон наземным и подводным целям с высокой точностью.",
+            "ko": "일본의 이중 40mm 구경 로켓발사기. 높은 정확도로 해상 및 해저 표적에 큰 데미지를 끼칠 수 있다.",
+            "ja": "日本製の双発自動40mmグレネードランチャーで、優れた精度で地上および水中目標に対して大きなダメージを与えることが可能。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [
+        "OH2BShuriken"
+    ],
+    "shipsWithSubsystem": [],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [],
+    "obtainViaString": [],
+    "_obtainVia": [],
+    "addedTimestamp": 1745798401
+}

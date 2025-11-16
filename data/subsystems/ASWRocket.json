@@ -1,0 +1,512 @@
+{
+    "name": "Roketsan ASW",
+    "id": "ASWRocket",
+    "description": "Turkish anti-submarine launcher system. High speed of the projectiles and fast reloading allow to fight effectively not only against submarines, but also against torpedoes.",
+    "subsystemTypeInt": 1,
+    "itemClassInt": 3,
+    "subsystemTypeString": "Grenade launcher",
+    "subsystemTypeStringPlural": "Grenade launchers",
+    "subsystemTypeSlug": "grenade-launcher",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": null,
+    "subclassTypeString": null,
+    "subclassTypeSlug": null,
+    "isAircraftModule": false,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": true,
+    "obtainViaShop": false,
+    "obtainViaMarket": true,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": true,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": true,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": false,
+    "isAlpha": false,
+    "hidden": false,
+    "allowed": true,
+    "canTargetSlug": [
+        "surface",
+        "underwater"
+    ],
+    "canTargetString": [
+        "Surface",
+        "Underwater"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 3,
+    "rarityTypeString": "Epic",
+    "rarityTypeSlug": "epic",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 2,
+    "tierString": "III",
+    "tierSlug": "3",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "roketsan-asw",
+    "icon": "ASWRocket",
+    "transparentImageUrl": "/images/sprites-2024-transparent/ASWRocket.webp?v=23fcc0ca",
+    "flagUrl": "/images/flags-4x/Turkish_Thumbnail.png",
+    "countryString": "Turkey",
+    "imageUrl": "/sprites-4x/ASWRocket.png",
+    "countrySlug": "turkey",
+    "compositeSquareImageUrl": "images/subsystem-square-composite/ASWRocket.jpeg?v=a64ffdf9",
+    "compositeImageUrl": "images/subsystem-composite/ASWRocket.jpeg?v=335ddf06",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/ASWRocket.jpeg?v=335ddf06"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/ASWRocket.jpeg?v=a64ffdf9"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/ASWRocket.webp?v=23fcc0ca"
+    },
+    "keywords": "ASW Rocket / ASW Rocket",
+    "weapons": [
+        {
+            "id": "ASWRocket",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 10,
+                        "formatted": "10"
+                    },
+                    "max": {
+                        "raw": 13,
+                        "formatted": "13"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 6,
+                        "formatted": "6"
+                    },
+                    "max": {
+                        "raw": 6,
+                        "formatted": "6"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0.25,
+                        "formatted": "0.25"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.25,
+                        "formatted": "0.25"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": "Automatic [firing type]",
+                        "formatted": "Automatic [firing type]"
+                    },
+                    "max": {
+                        "raw": "Automatic [firing type]",
+                        "formatted": "Automatic [firing type]"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0.2,
+                        "formatted": 20
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0.2,
+                        "formatted": 20
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 25,
+                        "formatted": "25"
+                    },
+                    "max": {
+                        "raw": 25,
+                        "formatted": "25"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0.1,
+                        "formatted": "0.1"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0.1,
+                        "formatted": "0.1"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 1950,
+                        "formatted": "1 950"
+                    },
+                    "max": {
+                        "raw": 2535,
+                        "formatted": "2 535"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 2145,
+                        "formatted": "2 145"
+                    },
+                    "max": {
+                        "raw": 2788.5,
+                        "formatted": "2 789"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 5,
+                        "formatted": "5"
+                    },
+                    "max": {
+                        "raw": 3.5,
+                        "formatted": "3.5"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 427.6457878,
+                        "formatted": "427.65"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 427.6457878,
+                        "formatted": "427.65"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 427.6457878,
+                        "formatted": "427.65"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 427.6457878,
+                        "formatted": "427.65"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 100,
+                        "formatted": "100"
+                    },
+                    "max": {
+                        "raw": 100,
+                        "formatted": "100"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 17,
+                        "formatted": "17"
+                    },
+                    "max": {
+                        "raw": 17,
+                        "formatted": "17"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 24,
+                        "formatted": "24"
+                    },
+                    "max": {
+                        "raw": 36,
+                        "formatted": "36"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 124991.99999999999,
+                        "formatted": "124 992"
+                    },
+                    "max": {
+                        "raw": 213233.68421052632,
+                        "formatted": "213 234"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 1.25,
+                        "formatted": "1.25"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 1.25,
+                        "formatted": "1.25"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 13020,
+                        "formatted": "13 020"
+                    },
+                    "max": {
+                        "raw": 16881,
+                        "formatted": "16 881"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 312480,
+                        "formatted": "312 480"
+                    },
+                    "max": {
+                        "raw": 312480,
+                        "formatted": "312 480"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 145,
+                        "formatted": "145"
+                    },
+                    "max": {
+                        "raw": 145,
+                        "formatted": "145"
+                    }
+                }
+            },
+            "lockTimeMax": 0,
+            "susceptibleToCountermeasuresBoolean": false,
+            "susceptibleToCountermeasuresString": "No",
+            "burstDamageInt": 13020,
+            "burstDamageString": "13 020",
+            "dpm": 124991.99999999999
+        }
+    ],
+    "subsystemTypeStringSecondary": null,
+    "totalDpm": 124991.99999999999,
+    "totalDpmString": "124 992",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 13020,
+                "formatted": "13 020"
+            },
+            "max": {
+                "raw": 16881,
+                "formatted": "16 881"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 312480,
+                "formatted": "312 480"
+            }
+        }
+    },
+    "hash": "20u9hlin",
+    "url": "roketsan-asw-20u9hlin",
+    "fullUrl": "/modules/grenade-launcher/roketsan-asw-20u9hlin",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": 3000,
+    "sellPriceValueString": "3 000",
+    "sellPriceUnitString": "Gold",
+    "sellPriceUnitSlug": "gold",
+    "i18n": {
+        "name": {
+            "zh-hans": "[罗克特桑]ASW",
+            "zh-hant": "羅克珊ASW"
+        },
+        "description": {
+            "zh-hans": "土耳其反潜火箭发射器系统。其高速弹药和快速重新装填有利于有效打击潜艇及拦截鱼雷。",
+            "zh-hant": "土耳其反潛火箭發射器系統。其高速彈藥和快速重新裝填有利於有效打擊潛艇及攔截魚雷。",
+            "id": "Sistem peluncur anti-kapal selam Turki. Kecepatan tinggi proyektil dan reload yang cepat memungkinkan untuk bertempur secara efektif tidak hanya melawan kapal selam, tetapi juga melawan torpedo.",
+            "ru": "Турецкая противолодочная пусковая установка. Высокая скорость снарядов и быстрая перезарядка позволяют эффективно бороться не только с подводными лодками, но и с торпедами.",
+            "ko": "터키의 대잠 발사 시스템. 발사체의 빠른 속도와 빠른 재장전으로 잠수함뿐만 아니라 어뢰에도 효과적으로 싸울 수 있다.",
+            "ja": "トルコのグレネードランチャーシステム。高速の発射体と短時間の再装填。"
+        }
+    },
+    "purchaseCurrencySlug": "battlepass",
+    "aircraftWithSubsystem": [],
+    "shipsWithSubsystem": [],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": true,
+    "obtainViaSlug": [
+        "market",
+        "battlepass",
+        "gacha",
+        "event-pass"
+    ],
+    "obtainViaString": [
+        "Market",
+        "Battle Pass",
+        "Gacha",
+        "Event Pass"
+    ],
+    "_obtainVia": [
+        {
+            "slug": "market",
+            "string": "Market"
+        }
+    ],
+    "addedTimestamp": 1667260801
+}

@@ -1,0 +1,514 @@
+{
+    "name": "AGM-176 Griffin",
+    "id": "MK208",
+    "description": "Lightweight guided missile. Several pieces are shot simultaneously. Too small to try to shoot them down with air defense.",
+    "subsystemTypeInt": 4,
+    "itemClassInt": 0,
+    "subsystemTypeString": "Missile battery",
+    "subsystemTypeStringPlural": "Missile batteries",
+    "subsystemTypeSlug": "missile-battery",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": 1,
+    "subclassTypeString": "ASM",
+    "subclassTypeSlug": "asm",
+    "isAircraftModule": false,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": true,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": false,
+    "isAlpha": false,
+    "hidden": false,
+    "allowed": true,
+    "canTargetSlug": [
+        "surface"
+    ],
+    "canTargetString": [
+        "Surface"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 0,
+    "rarityTypeString": "Common",
+    "rarityTypeSlug": "common",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 0,
+    "tierString": "I",
+    "tierSlug": "1",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "agm-176-griffin",
+    "icon": "MK208",
+    "transparentImageUrl": "/images/sprites-2024-transparent/MK208.webp?v=d3323468",
+    "flagUrl": "/images/flags-4x/USA_Thumbnail.png",
+    "countryString": "USA",
+    "imageUrl": "/sprites-4x/MK208.png",
+    "countrySlug": "usa",
+    "compositeSquareImageUrl": "images/subsystem-square-composite/MK208.jpeg?v=1dbde121",
+    "compositeImageUrl": "images/subsystem-composite/MK208.jpeg?v=820895ae",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/MK208.jpeg?v=820895ae"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/MK208.jpeg?v=1dbde121"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/MK208.webp?v=d3323468"
+    },
+    "keywords": "AGM-176 Гриффин",
+    "weapons": [
+        {
+            "id": "MK208",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 12,
+                        "formatted": "12"
+                    },
+                    "max": {
+                        "raw": 15.6,
+                        "formatted": "15.6"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 3,
+                        "formatted": "3"
+                    },
+                    "max": {
+                        "raw": 3,
+                        "formatted": "3"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0.2,
+                        "formatted": "0.2"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.2,
+                        "formatted": "0.2"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 1500,
+                        "formatted": "1 500"
+                    },
+                    "max": {
+                        "raw": 1950,
+                        "formatted": "1 950"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 1500,
+                        "formatted": "1 500"
+                    },
+                    "max": {
+                        "raw": 1950,
+                        "formatted": "1 950"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 5,
+                        "formatted": "5"
+                    },
+                    "max": {
+                        "raw": 3.5,
+                        "formatted": "3.5"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 291.5766735,
+                        "formatted": "291.58"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 291.5766735,
+                        "formatted": "291.58"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 15.55075592,
+                        "formatted": "15.55"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 15.55075592,
+                        "formatted": "15.55"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 35,
+                        "formatted": "35"
+                    },
+                    "max": {
+                        "raw": 35,
+                        "formatted": "35"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 100,
+                        "formatted": "100"
+                    },
+                    "max": {
+                        "raw": 100,
+                        "formatted": "100"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 500,
+                        "formatted": "500"
+                    },
+                    "max": {
+                        "raw": 500,
+                        "formatted": "500"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 37,
+                        "formatted": "37"
+                    },
+                    "max": {
+                        "raw": 56,
+                        "formatted": "56"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 49999.99999999999,
+                        "formatted": "50 000"
+                    },
+                    "max": {
+                        "raw": 90000,
+                        "formatted": "90 000"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 0.4,
+                        "formatted": "0.4"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.4,
+                        "formatted": "0.4"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 4500,
+                        "formatted": "4 500"
+                    },
+                    "max": {
+                        "raw": 5850,
+                        "formatted": "5 850"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 166500,
+                        "formatted": "166 500"
+                    },
+                    "max": {
+                        "raw": 166500,
+                        "formatted": "166 500"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 194.8,
+                        "formatted": "194.8"
+                    },
+                    "max": {
+                        "raw": 194.8,
+                        "formatted": "194.8"
+                    }
+                }
+            },
+            "lockTimeMax": 1,
+            "susceptibleToCountermeasuresBoolean": true,
+            "susceptibleToCountermeasuresString": "Yes",
+            "burstDamageInt": 4500,
+            "burstDamageString": "4 500",
+            "dpm": 49999.99999999999
+        }
+    ],
+    "subsystemTypeStringSecondary": null,
+    "totalDpm": 49999.99999999999,
+    "totalDpmString": "50 000",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 4500,
+                "formatted": "4 500"
+            },
+            "max": {
+                "raw": 5850,
+                "formatted": "5 850"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 166500,
+                "formatted": "166 500"
+            }
+        }
+    },
+    "hash": "2de2fzg3",
+    "url": "agm-176-griffin-2de2fzg3",
+    "fullUrl": "/modules/missile-battery/agm-176-griffin-2de2fzg3",
+    "priceValueInt": 45000,
+    "priceValueString": "45 000",
+    "priceUnitSlug": "dollars",
+    "priceUnitString": "Dollars",
+    "sellPriceValueInt": 22500,
+    "sellPriceValueString": "22 500",
+    "sellPriceUnitString": "Dollars",
+    "sellPriceUnitSlug": "dollars",
+    "i18n": {
+        "name": {
+            "zh-hans": "AGM-176\"格里芬\"",
+            "zh-hant": "AGM-176\"格里芬\""
+        },
+        "description": {
+            "zh-hans": "小型导弹，同时发射多枚。因体积小难以被防空武器拦截。",
+            "zh-hant": "小型導彈，同時發射多枚。 因體積小難以被防空武器攔截。",
+            "id": "Rudal ringan. Menembakkan beberapa rudal secara bersamaan.",
+            "ru": "Легкая ракета с наведением. Выпускается сразу несколько штук. Слишком маленькие для того, чтобы пытаться их сбить с ПВО.",
+            "ko": "경량 유도 미사일. 여러 탄환을 동시에 발사. 크기가 작아 방공 장비로 격추 불가.",
+            "ja": "複数のピースが同時に放たれる軽量誘導ミサイル。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [],
+    "shipsWithSubsystem": [
+        "Hurricane",
+        "S41Tiger",
+        "Trent"
+    ],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [
+        "shop",
+        "shop-dollars"
+    ],
+    "obtainViaString": [
+        "Shop",
+        "Shop (Dollars)"
+    ],
+    "_obtainVia": [
+        {
+            "slug": "shop",
+            "string": "Shop"
+        },
+        {
+            "slug": "shop-dollars",
+            "string": "Shop (Dollars)"
+        }
+    ],
+    "addedTimestamp": 0
+}

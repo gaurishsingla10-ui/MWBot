@@ -1,0 +1,511 @@
+{
+    "name": "P-800 Onyx (Cluster warhead)",
+    "id": "OnixCluster",
+    "description": "Onyx with a cluster warhead. Splits into cluster bombs at a specific distance from the target. Damage rate depends on the number of bombs that hit the target. Highly effective.",
+    "subsystemTypeInt": 4,
+    "itemClassInt": 0,
+    "subsystemTypeString": "Missile battery",
+    "subsystemTypeStringPlural": "Missile batteries",
+    "subsystemTypeSlug": "missile-battery",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": 1,
+    "subclassTypeString": "ASM",
+    "subclassTypeSlug": "asm",
+    "isAircraftModule": false,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": true,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": false,
+    "isAlpha": false,
+    "hidden": false,
+    "allowed": true,
+    "canTargetSlug": [
+        "surface"
+    ],
+    "canTargetString": [
+        "Surface"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 4,
+    "rarityTypeString": "Legendary",
+    "rarityTypeSlug": "legendary",
+    "requiredPlayerRarityTypeInt": 1,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "Hero",
+    "levelInt": 7,
+    "tierInt": 1,
+    "tierString": "II",
+    "tierSlug": "2",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "p-800-onyx-cluster-warhead",
+    "icon": "OnixCluster",
+    "transparentImageUrl": "/images/sprites-2024-transparent/OnixCluster.webp?v=aa97a92f",
+    "flagUrl": "/images/flags-4x/Russia_Thumbnail.png",
+    "countryString": "Russia",
+    "imageUrl": "/sprites-4x/OnixCluster.png",
+    "countrySlug": "russia",
+    "compositeSquareImageUrl": "images/subsystem-square-composite/OnixCluster.jpeg?v=96d8116f",
+    "compositeImageUrl": "images/subsystem-composite/OnixCluster.jpeg?v=2960c9b5",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/OnixCluster.jpeg?v=2960c9b5"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/OnixCluster.jpeg?v=96d8116f"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/OnixCluster.webp?v=aa97a92f"
+    },
+    "keywords": "П-800 Оникс (Кассетная боеголовка)",
+    "weapons": [
+        {
+            "id": "OnixCluster",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 10.666666666666664,
+                        "formatted": "10.67"
+                    },
+                    "max": {
+                        "raw": 13.866666666666664,
+                        "formatted": "13.87"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 26000,
+                        "formatted": "26 000"
+                    },
+                    "max": {
+                        "raw": 33800,
+                        "formatted": "33 800"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 26000,
+                        "formatted": "26 000"
+                    },
+                    "max": {
+                        "raw": 33800,
+                        "formatted": "33 800"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 10.5,
+                        "formatted": "10.5"
+                    },
+                    "max": {
+                        "raw": 7.35,
+                        "formatted": "7.35"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 417.92656535000003,
+                        "formatted": "417.93"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 417.92656535000003,
+                        "formatted": "417.93"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 58.3153347,
+                        "formatted": "58.32"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 58.3153347,
+                        "formatted": "58.32"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 40,
+                        "formatted": "40"
+                    },
+                    "max": {
+                        "raw": 40,
+                        "formatted": "40"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": 35,
+                        "formatted": "35"
+                    },
+                    "max": {
+                        "raw": 35,
+                        "formatted": "35"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 2,
+                        "formatted": "2"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 2,
+                        "formatted": "2"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 28,
+                        "formatted": "28"
+                    },
+                    "max": {
+                        "raw": 42,
+                        "formatted": "42"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 148571.42857142858,
+                        "formatted": "148 571"
+                    },
+                    "max": {
+                        "raw": 275918.3673469388,
+                        "formatted": "275 918"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 26000,
+                        "formatted": "26 000"
+                    },
+                    "max": {
+                        "raw": 33800,
+                        "formatted": "33 800"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 728000,
+                        "formatted": "728 000"
+                    },
+                    "max": {
+                        "raw": 728000,
+                        "formatted": "728 000"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 283.5,
+                        "formatted": "283.5"
+                    },
+                    "max": {
+                        "raw": 283.5,
+                        "formatted": "283.5"
+                    }
+                }
+            },
+            "lockTimeMax": 2,
+            "susceptibleToCountermeasuresBoolean": true,
+            "susceptibleToCountermeasuresString": "Yes",
+            "burstDamageInt": 26000,
+            "burstDamageString": "26 000",
+            "dpm": 148571.42857142858
+        }
+    ],
+    "subsystemTypeStringSecondary": null,
+    "totalDpm": 148571.42857142858,
+    "totalDpmString": "148 571",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 26000,
+                "formatted": "26 000"
+            },
+            "max": {
+                "raw": 33800,
+                "formatted": "33 800"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 728000,
+                "formatted": "728 000"
+            }
+        }
+    },
+    "hash": "2uks6ve6",
+    "url": "p-800-onyx-cluster-warhead-2uks6ve6",
+    "fullUrl": "/modules/missile-battery/p-800-onyx-cluster-warhead-2uks6ve6",
+    "priceValueInt": 285000,
+    "priceValueString": "285 000",
+    "priceUnitSlug": "dollars",
+    "priceUnitString": "Dollars",
+    "sellPriceValueInt": 142500,
+    "sellPriceValueString": "142 500",
+    "sellPriceUnitString": "Dollars",
+    "sellPriceUnitSlug": "dollars",
+    "i18n": {
+        "name": {
+            "zh-hans": "P-800\"缟玛瑙\"(集束)",
+            "zh-hant": "P-800\"縝瑪瑙\"(束)",
+            "ru": "P-800 Onyx (Кассетная боеголовка)"
+        },
+        "description": {
+            "zh-hans": "装备集束弹头，在距离目标一定距离时释放分弹头。杀伤效果取决于命中目标的弹头数。总体杀伤效率较高。",
+            "zh-hant": "裝備集束彈頭，在距離目標一定距離時釋放分彈頭。 殺傷效果取決於命中目標的彈頭數。 整體殺傷效率較高。",
+            "id": "P-800 Onyx dengan hulu ledak klaster. Terbagi menjadi bom klaster pada jarak tertentu dari target. Tingkat kerusakan tergantung pada jumlah bom yang mengenai target. Sangat efektif.",
+            "ru": "Оникс с кассетной боеголовкой. На определенном расстоянии от цели разделяется на кассетные бомбы. Кол-во урона зависит от кол-ва бомб, которые попали по цели. Очень эффективно.",
+            "ko": "군집 탄두를 가진 오닉스. 목표물에서 특정 거리에 도달하면 분할하여 군집 폭탄이 된다. 데미지는 목표물에 맞은 폭탄의 수에 따라 다르다. 매우 효과적이다.",
+            "ja": "小型の爆弾、複数のクラスター弾頭を装備。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [],
+    "shipsWithSubsystem": [],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [
+        "shop",
+        "shop-dollars"
+    ],
+    "obtainViaString": [
+        "Shop",
+        "Shop (Dollars)"
+    ],
+    "_obtainVia": [
+        {
+            "slug": "shop",
+            "string": "Shop"
+        },
+        {
+            "slug": "shop-dollars",
+            "string": "Shop (Dollars)"
+        }
+    ],
+    "addedTimestamp": 0
+}

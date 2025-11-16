@@ -1,0 +1,503 @@
+{
+    "name": "91RE1 Otvet",
+    "id": "PLRKOtvet",
+    "description": "A promising Russian anti-submarine missile system. It was developed on the basis of the Kalibr cruise missile and is designed to destroy submarines of a potential enemy. The system can be launched both on the surface and underwater.",
+    "subsystemTypeInt": 4,
+    "itemClassInt": 14,
+    "subsystemTypeString": "Missile battery",
+    "subsystemTypeStringPlural": "Missile batteries",
+    "subsystemTypeSlug": "missile-battery",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": null,
+    "subclassTypeString": null,
+    "subclassTypeSlug": null,
+    "isAircraftModule": false,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": true,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": true,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": false,
+    "isAlpha": false,
+    "hidden": false,
+    "allowed": true,
+    "canTargetSlug": [
+        "surface",
+        "underwater"
+    ],
+    "canTargetString": [
+        "Surface",
+        "Underwater"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 3,
+    "rarityTypeString": "Epic",
+    "rarityTypeSlug": "epic",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 2,
+    "tierString": "III",
+    "tierSlug": "3",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": true,
+    "underwaterLaunchString": "Yes",
+    "slug": "91re1-otvet",
+    "icon": "PLRKOtvet",
+    "transparentImageUrl": "/images/sprites-2024-transparent/PLRKOtvet.webp?v=d5e5e440",
+    "flagUrl": "/images/flags-4x/Russia_Thumbnail.png",
+    "countryString": "Russia",
+    "imageUrl": "/sprites-4x/PLRKOtvet.png",
+    "countrySlug": "russia",
+    "compositeSquareImageUrl": "images/subsystem-square-composite/PLRKOtvet.jpeg?v=0db39664",
+    "compositeImageUrl": "images/subsystem-composite/PLRKOtvet.jpeg?v=66bae728",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/PLRKOtvet.jpeg?v=66bae728"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/PLRKOtvet.jpeg?v=0db39664"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/PLRKOtvet.webp?v=d5e5e440"
+    },
+    "keywords": null,
+    "weapons": [
+        {
+            "id": "PLRKOtvet",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 7.666666666666666,
+                        "formatted": "7.67"
+                    },
+                    "max": {
+                        "raw": 9.966666666666665,
+                        "formatted": "9.97"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 16500,
+                        "formatted": "16 500"
+                    },
+                    "max": {
+                        "raw": 21450,
+                        "formatted": "21 450"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 16500,
+                        "formatted": "16 500"
+                    },
+                    "max": {
+                        "raw": 21450,
+                        "formatted": "21 450"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 8.5,
+                        "formatted": "8.5"
+                    },
+                    "max": {
+                        "raw": 5.95,
+                        "formatted": "5.95"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 417.92656535000003,
+                        "formatted": "417.93"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 417.92656535000003,
+                        "formatted": "417.93"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 29.15766735,
+                        "formatted": "29.16"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 29.15766735,
+                        "formatted": "29.16"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 60,
+                        "formatted": "60"
+                    },
+                    "max": {
+                        "raw": 60,
+                        "formatted": "60"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": 150,
+                        "formatted": "150"
+                    },
+                    "max": {
+                        "raw": 150,
+                        "formatted": "150"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 1.5,
+                        "formatted": "1.5"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 1.5,
+                        "formatted": "1.5"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 22,
+                        "formatted": "22"
+                    },
+                    "max": {
+                        "raw": 33,
+                        "formatted": "33"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 116470.58823529413,
+                        "formatted": "116 471"
+                    },
+                    "max": {
+                        "raw": 216302.52100840336,
+                        "formatted": "216 303"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 16500,
+                        "formatted": "16 500"
+                    },
+                    "max": {
+                        "raw": 21450,
+                        "formatted": "21 450"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 363000,
+                        "formatted": "363 000"
+                    },
+                    "max": {
+                        "raw": 363000,
+                        "formatted": "363 000"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 178.5,
+                        "formatted": "178.5"
+                    },
+                    "max": {
+                        "raw": 178.5,
+                        "formatted": "178.5"
+                    }
+                }
+            },
+            "lockTimeMax": 1.5,
+            "susceptibleToCountermeasuresBoolean": false,
+            "susceptibleToCountermeasuresString": "No",
+            "burstDamageInt": 16500,
+            "burstDamageString": "16 500",
+            "dpm": 116470.58823529413
+        }
+    ],
+    "subsystemTypeStringSecondary": null,
+    "totalDpm": 116470.58823529413,
+    "totalDpmString": "116 471",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 16500,
+                "formatted": "16 500"
+            },
+            "max": {
+                "raw": 21450,
+                "formatted": "21 450"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 363000,
+                "formatted": "363 000"
+            }
+        }
+    },
+    "hash": "bu1xtosu",
+    "url": "91re1-otvet-bu1xtosu",
+    "fullUrl": "/modules/missile-battery/91re1-otvet-bu1xtosu",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": 5000000,
+    "sellPriceValueString": "5 000 000",
+    "sellPriceUnitString": "Dollars",
+    "sellPriceUnitSlug": "dollars",
+    "i18n": {
+        "name": {
+            "zh-hans": "91RE1\"响应\"",
+            "zh-hant": "91RE1\"響應\""
+        },
+        "description": {
+            "zh-hans": "俄罗斯先进反潜导弹系统。其以“口径”巡航导弹为基础研制，旨在摧毁敌方潜艇。该反潜导弹可从水面及水下发射。",
+            "zh-hant": "俄羅斯先進反潛導彈系統。其以\"口徑\"巡航導彈為基礎研發，旨在摧毀敵方潛艇。此反潛導彈可從水面及水下發射。",
+            "id": "Sistem rudal antikapal selam Rusia yang menjanjikan. Rudal ini dikembangkan berdasarkan rudal jelajah Kalibr dan dirancang untuk menghancurkan kapal selam musuh potensial. Sistem ini dapat diluncurkan baik di permukaan maupun di bawah air.",
+            "ru": "Перспективный российский противолодочный ракетный комплекс. Разработан на базе крылатой ракеты \"Калибр\" и предназначен для поражения субмарин вероятного противника. Запуск комплекса производится как в надводном, так и в подводном положении.",
+            "ko": "러시아의 미래형 대잠 미사일 시스템. Kalibr 순항 미사일을 근간으로 하여, 적으로 의심되는 잠수함들을 격침할 수 있도록 설계되었다. 미사일은 수상 및 수중 플랫폼에서 모두 발사할 수 있다.",
+            "ja": "水中でも発射可能、カリブル巡航ミサイルをベースに開発されたロシアの対潜水艦ミサイルシステム。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [],
+    "shipsWithSubsystem": [],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [
+        "gacha",
+        "event-pass"
+    ],
+    "obtainViaString": [
+        "Gacha",
+        "Event Pass"
+    ],
+    "_obtainVia": [],
+    "addedTimestamp": 1736380801
+}

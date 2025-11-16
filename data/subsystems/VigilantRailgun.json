@@ -1,0 +1,501 @@
+{
+    "name": "Vigilant Railgun (60mm)",
+    "id": "VigilantRailgun",
+    "description": "A heavy, aircraft rail gun of 60mm caliber designed to attack air and surface targets.",
+    "subsystemTypeInt": 4,
+    "itemClassInt": 1,
+    "subsystemTypeString": "Cannon",
+    "subsystemTypeStringPlural": "Cannons",
+    "subsystemTypeSlug": "cannon",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": null,
+    "subclassTypeString": null,
+    "subclassTypeSlug": null,
+    "isAircraftModule": true,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": true,
+    "isAlpha": false,
+    "hidden": true,
+    "allowed": false,
+    "canTargetSlug": [
+        "surface",
+        "air"
+    ],
+    "canTargetString": [
+        "Surface",
+        "Air"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 1,
+    "rarityTypeString": "Enhanced",
+    "rarityTypeSlug": "enhanced",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 1,
+    "tierString": "II",
+    "tierSlug": "2",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "vigilant-railgun-60mm",
+    "icon": "GSH23",
+    "transparentImageUrl": "/images/sprites-2024-transparent/GSH23.webp?v=d8eb26e4",
+    "flagUrl": "",
+    "countryString": null,
+    "imageUrl": "/sprites-4x/GSH23.png",
+    "countrySlug": null,
+    "compositeSquareImageUrl": "images/subsystem-square-composite/VigilantRailgun.jpeg?v=db2c1f6f",
+    "compositeImageUrl": "images/subsystem-composite/VigilantRailgun.jpeg?v=9914f79f",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/VigilantRailgun.jpeg?v=9914f79f"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/VigilantRailgun.jpeg?v=db2c1f6f"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/GSH23.webp?v=d8eb26e4"
+    },
+    "keywords": "Vigilant Railgun (60мм)",
+    "weapons": [
+        {
+            "id": "VigilantRailgun",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 4,
+                        "formatted": "4"
+                    },
+                    "max": {
+                        "raw": 4,
+                        "formatted": "4"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 5,
+                        "formatted": "5"
+                    },
+                    "max": {
+                        "raw": 5,
+                        "formatted": "5"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0.35,
+                        "formatted": "0.35"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.35,
+                        "formatted": "0.35"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": "Semi-automatic",
+                        "formatted": "Semi-automatic"
+                    },
+                    "max": {
+                        "raw": "Semi-automatic",
+                        "formatted": "Semi-automatic"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0.2,
+                        "formatted": 20
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0.2,
+                        "formatted": 20
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 4000,
+                        "formatted": "4 000"
+                    },
+                    "max": {
+                        "raw": 4000,
+                        "formatted": "4 000"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 4400,
+                        "formatted": "4 400"
+                    },
+                    "max": {
+                        "raw": 4400,
+                        "formatted": "4 400"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 9.5,
+                        "formatted": "9.5"
+                    },
+                    "max": {
+                        "raw": 9.5,
+                        "formatted": "9.5"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 874.7300205,
+                        "formatted": "874.73"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 874.7300205,
+                        "formatted": "874.73"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 874.7300205,
+                        "formatted": "874.73"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 874.7300205,
+                        "formatted": "874.73"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 100,
+                        "formatted": "100"
+                    },
+                    "max": {
+                        "raw": 100,
+                        "formatted": "100"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 22,
+                        "formatted": "22"
+                    },
+                    "max": {
+                        "raw": 22,
+                        "formatted": "22"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 117333.33333333334,
+                        "formatted": "117 333"
+                    },
+                    "max": {
+                        "raw": 117333.33333333334,
+                        "formatted": "117 333"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 1.75,
+                        "formatted": "1.75"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 1.75,
+                        "formatted": "1.75"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 22000,
+                        "formatted": "22 000"
+                    },
+                    "max": {
+                        "raw": 22000,
+                        "formatted": "22 000"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 22000,
+                        "formatted": "22 000"
+                    },
+                    "max": {
+                        "raw": 22000,
+                        "formatted": "22 000"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 1.75,
+                        "formatted": "1.75"
+                    },
+                    "max": {
+                        "raw": 1.75,
+                        "formatted": "1.75"
+                    }
+                }
+            },
+            "lockTimeMax": 0,
+            "susceptibleToCountermeasuresBoolean": false,
+            "susceptibleToCountermeasuresString": "No",
+            "burstDamageInt": 22000,
+            "burstDamageString": "22 000",
+            "dpm": 117333.33333333334
+        }
+    ],
+    "subsystemTypeStringSecondary": "Cannon",
+    "totalDpm": 117333.33333333334,
+    "totalDpmString": "117 333",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 22000,
+                "formatted": "22 000"
+            },
+            "max": {
+                "raw": 22000,
+                "formatted": "22 000"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 22000,
+                "formatted": "22 000"
+            }
+        }
+    },
+    "hash": "4ox9nm31",
+    "url": "vigilant-railgun-60mm-4ox9nm31",
+    "fullUrl": "/modules/cannon/vigilant-railgun-60mm-4ox9nm31",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": null,
+    "sellPriceValueString": null,
+    "sellPriceUnitString": null,
+    "sellPriceUnitSlug": null,
+    "i18n": {
+        "name": {
+            "zh-hans": "警惕轨道炮(60 mm)",
+            "zh-hant": "警惕電磁炮(60 mm)",
+            "ru": "Vigilant Railgun (60мм)",
+            "ja": "Vigilant Railgun (60 mm)"
+        },
+        "description": {
+            "zh-hans": "60毫米口径重型机载轨道炮，设计用于攻击空中与水面目标。",
+            "zh-hant": "設計用於攻擊空中與水面目標的60毫米口徑重型機載電磁炮。",
+            "id": "Senapan rel pesawat berat kaliber 60 mm yang dirancang untuk menyerang sasaran udara dan permukaan.",
+            "ru": "Тяжелое, авиационное рельсовое орудие калибром 60мм, предназначенное для поражения воздушных и надводных целей.",
+            "ko": "대공 대함 모두 가능한, 60mm 구경 고중량 항공기 레일건.",
+            "ja": "空中および地表目標を攻撃するために設計された口径 60 mm の高重量航空機レールガン。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [
+        "V247Vigilant"
+    ],
+    "shipsWithSubsystem": [],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [],
+    "obtainViaString": [],
+    "_obtainVia": [],
+    "addedTimestamp": 1714521601
+}

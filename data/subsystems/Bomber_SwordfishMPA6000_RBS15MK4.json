@@ -1,0 +1,497 @@
+{
+    "name": "RBS 15 Mk. IV Gungnir",
+    "id": "Bomber_SwordfishMPA6000_RBS15MK4",
+    "description": "A highly optimized Swedish anti-ship missile, capable of engaging surface targets at long ranges. Covers long distances quickly and can bypass heat decoys.",
+    "subsystemTypeInt": 4,
+    "itemClassInt": 0,
+    "subsystemTypeString": "Missile battery",
+    "subsystemTypeStringPlural": "Missile batteries",
+    "subsystemTypeSlug": "missile-battery",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": null,
+    "subclassTypeString": null,
+    "subclassTypeSlug": null,
+    "isAircraftModule": true,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": true,
+    "isAlpha": false,
+    "hidden": true,
+    "allowed": false,
+    "canTargetSlug": [
+        "surface"
+    ],
+    "canTargetString": [
+        "Surface"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 2,
+    "rarityTypeString": "Rare",
+    "rarityTypeSlug": "rare",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 2,
+    "tierString": "III",
+    "tierSlug": "3",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "rbs-15-mk-iv-gungnir",
+    "icon": "RBS15",
+    "transparentImageUrl": "/images/sprites-2024-transparent/RBS15.webp?v=991b8ff8",
+    "flagUrl": "",
+    "countryString": null,
+    "imageUrl": "/sprites-4x/RBS15.png",
+    "countrySlug": null,
+    "compositeSquareImageUrl": "images/subsystem-square-composite/Bomber_SwordfishMPA6000_RBS15MK4.jpeg?v=4b0f65d3",
+    "compositeImageUrl": "images/subsystem-composite/Bomber_SwordfishMPA6000_RBS15MK4.jpeg?v=c9abe66c",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/Bomber_SwordfishMPA6000_RBS15MK4.jpeg?v=c9abe66c"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/Bomber_SwordfishMPA6000_RBS15MK4.jpeg?v=4b0f65d3"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/RBS15.webp?v=991b8ff8"
+    },
+    "keywords": null,
+    "weapons": [
+        {
+            "id": "Bomber_SwordfishMPA6000_RBS15MK4",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 10,
+                        "formatted": "10"
+                    },
+                    "max": {
+                        "raw": 10,
+                        "formatted": "10"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 2,
+                        "formatted": "2"
+                    },
+                    "max": {
+                        "raw": 2,
+                        "formatted": "2"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0.6,
+                        "formatted": "0.6"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.6,
+                        "formatted": "0.6"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": "Automatic [firing type]",
+                        "formatted": "Automatic [firing type]"
+                    },
+                    "max": {
+                        "raw": "Automatic [firing type]",
+                        "formatted": "Automatic [firing type]"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 12500,
+                        "formatted": "12 500"
+                    },
+                    "max": {
+                        "raw": 12500,
+                        "formatted": "12 500"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 12500,
+                        "formatted": "12 500"
+                    },
+                    "max": {
+                        "raw": 12500,
+                        "formatted": "12 500"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 10,
+                        "formatted": "10"
+                    },
+                    "max": {
+                        "raw": 10,
+                        "formatted": "10"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 466.5226776,
+                        "formatted": "466.52"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 466.5226776,
+                        "formatted": "466.52"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 136.0691143,
+                        "formatted": "136.07"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 136.0691143,
+                        "formatted": "136.07"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 80,
+                        "formatted": "80"
+                    },
+                    "max": {
+                        "raw": 80,
+                        "formatted": "80"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": 135,
+                        "formatted": "135"
+                    },
+                    "max": {
+                        "raw": 135,
+                        "formatted": "135"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 1.5,
+                        "formatted": "1.5"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 1.5,
+                        "formatted": "1.5"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 4,
+                        "formatted": "4"
+                    },
+                    "max": {
+                        "raw": 4,
+                        "formatted": "4"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 141509.43396226416,
+                        "formatted": "141 509"
+                    },
+                    "max": {
+                        "raw": 141509.43396226416,
+                        "formatted": "141 509"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 0.6,
+                        "formatted": "0.6"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.6,
+                        "formatted": "0.6"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 25000,
+                        "formatted": "25 000"
+                    },
+                    "max": {
+                        "raw": 25000,
+                        "formatted": "25 000"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 100000,
+                        "formatted": "100 000"
+                    },
+                    "max": {
+                        "raw": 100000,
+                        "formatted": "100 000"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 32.4,
+                        "formatted": "32.4"
+                    },
+                    "max": {
+                        "raw": 32.4,
+                        "formatted": "32.4"
+                    }
+                }
+            },
+            "lockTimeMax": 1.5,
+            "susceptibleToCountermeasuresBoolean": false,
+            "susceptibleToCountermeasuresString": "No",
+            "burstDamageInt": 25000,
+            "burstDamageString": "25 000",
+            "dpm": 141509.43396226416
+        }
+    ],
+    "subsystemTypeStringSecondary": "Missile",
+    "totalDpm": 141509.43396226416,
+    "totalDpmString": "141 509",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 25000,
+                "formatted": "25 000"
+            },
+            "max": {
+                "raw": 25000,
+                "formatted": "25 000"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 100000,
+                "formatted": "100 000"
+            }
+        }
+    },
+    "hash": "7qi4ihds",
+    "url": "rbs-15-mk-iv-gungnir-7qi4ihds",
+    "fullUrl": "/modules/missile-battery/rbs-15-mk-iv-gungnir-7qi4ihds",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": null,
+    "sellPriceValueString": null,
+    "sellPriceUnitString": null,
+    "sellPriceUnitSlug": null,
+    "i18n": {
+        "name": {
+            "zh-hans": "RBS 15 Mk. IV\"永恒之枪\"",
+            "zh-hant": "RBS 15 Mk. IV\"永恆之槍\""
+        },
+        "description": {
+            "zh-hans": "瑞典反舰导弹深度改进型号，能够远距离攻击水面目标。可快速命中远程目标，并无视热诱。",
+            "zh-hant": "瑞典深度改進型反艦導彈，可遠距離攻擊地面目標，覆蓋距離快且能規避熱誘餌。",
+            "id": "Rudal anti-kapal Swedia yang sangat dioptimalkan, yang mampu menyerang target permukaan pada jarak jauh. Menjangkau jarak jauh dengan cepat dan dapat melewati umpan panas.",
+            "ru": "Высокооптимизированная шведская противокорабельная ракета, способная поражать надводные цели на больших дистанциях. Быстро преодолевает большие расстояния и может обходить тепловые ловушки.",
+            "ko": "고도로 최적화된 스웨덴의 대함 미사일이며, 장거리에서 수상 목표물에 대한 교전이 가능하다. 긴 사정거리를 빠르게 공격 가능하고 미사일 기만체를 무시한다.",
+            "ja": "高性能に最適化されたスウェーデン製対艦ミサイル。長距離の水上目標を精確に叩く能力を持ち、高速での長距離侵攻が可能。赤外線デコイを回避する高度な対抗手段も備えている。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [
+        "SwordfishMPA6000"
+    ],
+    "shipsWithSubsystem": [],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [],
+    "obtainViaString": [],
+    "_obtainVia": [],
+    "addedTimestamp": 1748736001
+}

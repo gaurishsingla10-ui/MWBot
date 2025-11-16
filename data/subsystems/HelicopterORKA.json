@@ -1,0 +1,499 @@
+{
+    "name": "ORKA",
+    "id": "HelicopterORKA",
+    "description": "New generation lightweight torpedo capable of being launched from surface ships and aircraft.",
+    "subsystemTypeInt": 1,
+    "itemClassInt": 0,
+    "subsystemTypeString": "Missile battery",
+    "subsystemTypeStringPlural": "Missile batteries",
+    "subsystemTypeSlug": "missile-battery",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": null,
+    "subclassTypeString": null,
+    "subclassTypeSlug": null,
+    "isAircraftModule": true,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": true,
+    "isAlpha": false,
+    "hidden": true,
+    "allowed": false,
+    "canTargetSlug": [
+        "surface",
+        "underwater"
+    ],
+    "canTargetString": [
+        "Surface",
+        "Underwater"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 1,
+    "rarityTypeString": "Enhanced",
+    "rarityTypeSlug": "enhanced",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 1,
+    "tierString": "II",
+    "tierSlug": "2",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": true,
+    "underwaterLaunchString": "Yes",
+    "slug": "orka",
+    "icon": "HelicopterORKA",
+    "transparentImageUrl": "/images/sprites-2024-transparent/HelicopterORKA.webp?v=d0b908d3",
+    "flagUrl": "",
+    "countryString": null,
+    "imageUrl": "/sprites-4x/HelicopterORKA.png",
+    "countrySlug": null,
+    "compositeSquareImageUrl": "images/subsystem-square-composite/HelicopterORKA.jpeg?v=5aea6a65",
+    "compositeImageUrl": "images/subsystem-composite/HelicopterORKA.jpeg?v=0e03e12a",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/HelicopterORKA.jpeg?v=0e03e12a"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/HelicopterORKA.jpeg?v=5aea6a65"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/HelicopterORKA.webp?v=d0b908d3"
+    },
+    "keywords": null,
+    "weapons": [
+        {
+            "id": "HelicopterORKA",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 5,
+                        "formatted": "5"
+                    },
+                    "max": {
+                        "raw": 5,
+                        "formatted": "5"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 1000,
+                        "formatted": "1 000"
+                    },
+                    "max": {
+                        "raw": 1000,
+                        "formatted": "1 000"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0.6666666666666665,
+                        "formatted": "0.67"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0.6666666666666665,
+                        "formatted": "0.67"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 26000,
+                        "formatted": "26 000"
+                    },
+                    "max": {
+                        "raw": 26000,
+                        "formatted": "26 000"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 26000,
+                        "formatted": "26 000"
+                    },
+                    "max": {
+                        "raw": 26000,
+                        "formatted": "26 000"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 13,
+                        "formatted": "13"
+                    },
+                    "max": {
+                        "raw": 13,
+                        "formatted": "13"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 116.6306694,
+                        "formatted": "116.63"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 116.6306694,
+                        "formatted": "116.63"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 21.38228939,
+                        "formatted": "21.38"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 21.38228939,
+                        "formatted": "21.38"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 16,
+                        "formatted": "16"
+                    },
+                    "max": {
+                        "raw": 16,
+                        "formatted": "16"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": 16000,
+                        "formatted": "16 000"
+                    },
+                    "max": {
+                        "raw": 16000,
+                        "formatted": "16 000"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 30,
+                        "formatted": "30"
+                    },
+                    "max": {
+                        "raw": 30,
+                        "formatted": "30"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 3,
+                        "formatted": "3"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 3,
+                        "formatted": "3"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 5,
+                        "formatted": "5"
+                    },
+                    "max": {
+                        "raw": 5,
+                        "formatted": "5"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 124615.38461538462,
+                        "formatted": "124 615"
+                    },
+                    "max": {
+                        "raw": 124615.38461538462,
+                        "formatted": "124 615"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 27000,
+                        "formatted": "27 000"
+                    },
+                    "max": {
+                        "raw": 27000,
+                        "formatted": "27 000"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 135000,
+                        "formatted": "135 000"
+                    },
+                    "max": {
+                        "raw": 135000,
+                        "formatted": "135 000"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 52,
+                        "formatted": "52"
+                    },
+                    "max": {
+                        "raw": 52,
+                        "formatted": "52"
+                    }
+                }
+            },
+            "lockTimeMax": 3,
+            "susceptibleToCountermeasuresBoolean": true,
+            "susceptibleToCountermeasuresString": "Yes",
+            "burstDamageInt": 27000,
+            "burstDamageString": "27 000",
+            "dpm": 124615.38461538462
+        }
+    ],
+    "subsystemTypeStringSecondary": "Torpedo",
+    "totalDpm": 124615.38461538462,
+    "totalDpmString": "124 615",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 27000,
+                "formatted": "27 000"
+            },
+            "max": {
+                "raw": 27000,
+                "formatted": "27 000"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 135000,
+                "formatted": "135 000"
+            }
+        }
+    },
+    "hash": "d6mud4e8",
+    "url": "orka-d6mud4e8",
+    "fullUrl": "/modules/missile-battery/orka-d6mud4e8",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": null,
+    "sellPriceValueString": null,
+    "sellPriceUnitString": null,
+    "sellPriceUnitSlug": null,
+    "i18n": {
+        "name": {
+            "zh-hans": "奥卡",
+            "zh-hant": "奧卡"
+        },
+        "description": {
+            "zh-hans": "能够舰载以及机载发射的新一代轻型鱼雷。",
+            "zh-hant": "能夠從水面以及機載發射的新一代輕型魚雷。",
+            "id": "Torpedo ringan generasi baru yang mampu diluncurkan dari kapal permukaan dan pesawat terbang.",
+            "ru": "Легкая торпеда нового поколения воздушного и корабельного базирования.",
+            "ko": "수상함과 항공기에서 발사할 수 있는 차세대 경량 어뢰.",
+            "ja": "水上艦艇や航空機から発射可能な新世代の軽量魚雷。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [
+        "T929"
+    ],
+    "shipsWithSubsystem": [],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [],
+    "obtainViaString": [],
+    "_obtainVia": [],
+    "addedTimestamp": 0
+}

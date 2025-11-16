@@ -1,0 +1,501 @@
+{
+    "name": "Giat AM (30 mm)",
+    "id": "GiatAM",
+    "description": "Revolver cannon with electric ignition and automatic recocking. Can fire both air and ground targets.",
+    "subsystemTypeInt": 1,
+    "itemClassInt": 1,
+    "subsystemTypeString": "Cannon",
+    "subsystemTypeStringPlural": "Cannons",
+    "subsystemTypeSlug": "cannon",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": null,
+    "subclassTypeString": null,
+    "subclassTypeSlug": null,
+    "isAircraftModule": true,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": true,
+    "isAlpha": false,
+    "hidden": true,
+    "allowed": false,
+    "canTargetSlug": [
+        "surface",
+        "air"
+    ],
+    "canTargetString": [
+        "Surface",
+        "Air"
+    ],
+    "hasInfiniteAmmo": true,
+    "rarityTypeInt": 1,
+    "rarityTypeString": "Enhanced",
+    "rarityTypeSlug": "enhanced",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 2,
+    "tierString": "III",
+    "tierSlug": "3",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "giat-am-30-mm",
+    "icon": "GiatAM",
+    "transparentImageUrl": "/images/sprites-2024-transparent/GiatAM.webp?v=5e8703c5",
+    "flagUrl": "",
+    "countryString": null,
+    "imageUrl": "/sprites-4x/GiatAM.png",
+    "countrySlug": null,
+    "compositeSquareImageUrl": "images/subsystem-square-composite/GiatAM.jpeg?v=1e3c8a16",
+    "compositeImageUrl": "images/subsystem-composite/GiatAM.jpeg?v=8399b0bc",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/GiatAM.jpeg?v=8399b0bc"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/GiatAM.jpeg?v=1e3c8a16"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/GiatAM.webp?v=5e8703c5"
+    },
+    "keywords": "Giat AM (30мм)",
+    "weapons": [
+        {
+            "id": "GiatAM",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 3.333333333333333,
+                        "formatted": "3.33"
+                    },
+                    "max": {
+                        "raw": 3.333333333333333,
+                        "formatted": "3.33"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 30,
+                        "formatted": "30"
+                    },
+                    "max": {
+                        "raw": 30,
+                        "formatted": "30"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0.14,
+                        "formatted": "0.14"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.14,
+                        "formatted": "0.14"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": "Semi-automatic",
+                        "formatted": "Semi-automatic"
+                    },
+                    "max": {
+                        "raw": "Semi-automatic",
+                        "formatted": "Semi-automatic"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0.2,
+                        "formatted": 20
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0.2,
+                        "formatted": 20
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 550,
+                        "formatted": "550"
+                    },
+                    "max": {
+                        "raw": 550,
+                        "formatted": "550"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 605,
+                        "formatted": "605"
+                    },
+                    "max": {
+                        "raw": 605,
+                        "formatted": "605"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 7,
+                        "formatted": "7"
+                    },
+                    "max": {
+                        "raw": 7,
+                        "formatted": "7"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 583.153347,
+                        "formatted": "583.15"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 583.153347,
+                        "formatted": "583.15"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 583.153347,
+                        "formatted": "583.15"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 583.153347,
+                        "formatted": "583.15"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 100,
+                        "formatted": "100"
+                    },
+                    "max": {
+                        "raw": 100,
+                        "formatted": "100"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 10,
+                        "formatted": "10"
+                    },
+                    "max": {
+                        "raw": 10,
+                        "formatted": "10"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 20,
+                        "formatted": "20"
+                    },
+                    "max": {
+                        "raw": 20,
+                        "formatted": "20"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 97232.14285714287,
+                        "formatted": "97 232"
+                    },
+                    "max": {
+                        "raw": 97232.14285714287,
+                        "formatted": "97 232"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 4.2,
+                        "formatted": "4.2"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 4.2,
+                        "formatted": "4.2"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 18150,
+                        "formatted": "18 150"
+                    },
+                    "max": {
+                        "raw": 18150,
+                        "formatted": "18 150"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 363000,
+                        "formatted": "363 000"
+                    },
+                    "max": {
+                        "raw": 363000,
+                        "formatted": "363 000"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 217,
+                        "formatted": "217"
+                    },
+                    "max": {
+                        "raw": 217,
+                        "formatted": "217"
+                    }
+                }
+            },
+            "lockTimeMax": 0,
+            "susceptibleToCountermeasuresBoolean": false,
+            "susceptibleToCountermeasuresString": "No",
+            "burstDamageInt": 18150,
+            "burstDamageString": "18 150",
+            "dpm": 97232.14285714287
+        }
+    ],
+    "subsystemTypeStringSecondary": "Cannon",
+    "totalDpm": 97232.14285714287,
+    "totalDpmString": "97 232",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 18150,
+                "formatted": "18 150"
+            },
+            "max": {
+                "raw": 18150,
+                "formatted": "18 150"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 363000,
+                "formatted": "363 000"
+            }
+        }
+    },
+    "hash": "cf2pe626",
+    "url": "giat-am-30-mm-cf2pe626",
+    "fullUrl": "/modules/cannon/giat-am-30-mm-cf2pe626",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": null,
+    "sellPriceValueString": null,
+    "sellPriceUnitString": null,
+    "sellPriceUnitSlug": null,
+    "i18n": {
+        "name": {
+            "zh-hans": "基亚特AM(30 mm)",
+            "zh-hant": "基亞特 AM(30 mm)",
+            "ru": "Giat AM (30 мм)"
+        },
+        "description": {
+            "zh-hans": "配有电动击发、自动反冲装置的单管转膛机炮。可攻击空中与地面目标。",
+            "zh-hant": "帶有電動擊發、自動反沖裝置的單管轉膛機砲。可攻擊空中與地面目標。",
+            "id": "Meriam repolper dengan pembakaran elektrik dan penguncian ulang otomatis. Dapat menembak target udara dan permukaan.",
+            "ru": "Авиационная пушка револьверного типа с электрическим воспламенением и автоматической перезарядкой, может стрелять как по воздушным, так и по наземным целям.",
+            "ko": "전기 점화 및 자동 장전 기능이 있는 리볼버 대포. 공중 및 지상 표적을 모두 발사할 수 있다.",
+            "ja": "電動式点火と自動リコックを備えた電動式リボルバー キャノン。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [
+        "NH90",
+        "EC665"
+    ],
+    "shipsWithSubsystem": [],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [],
+    "obtainViaString": [],
+    "_obtainVia": [],
+    "addedTimestamp": 0
+}

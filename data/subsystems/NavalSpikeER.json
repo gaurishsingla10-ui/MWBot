@@ -1,0 +1,506 @@
+{
+    "name": "Naval Spike ER",
+    "id": "NavalSpikeER",
+    "description": "A maritime modification of the famous Spike missile of Israeli army. It has fast target acquisition and reload, while being effective at medium ranges due to its mediocre speed. Can ignore heat decoys.",
+    "subsystemTypeInt": 4,
+    "itemClassInt": 0,
+    "subsystemTypeString": "Missile battery",
+    "subsystemTypeStringPlural": "Missile batteries",
+    "subsystemTypeSlug": "missile-battery",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": 1,
+    "subclassTypeString": "ASM",
+    "subclassTypeSlug": "asm",
+    "isAircraftModule": false,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": true,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": false,
+    "isAlpha": false,
+    "hidden": false,
+    "allowed": true,
+    "canTargetSlug": [
+        "surface"
+    ],
+    "canTargetString": [
+        "Surface"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 3,
+    "rarityTypeString": "Epic",
+    "rarityTypeSlug": "epic",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 2,
+    "tierString": "III",
+    "tierSlug": "3",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "naval-spike-er",
+    "icon": "NavalSpikeER",
+    "transparentImageUrl": "/images/sprites-2024-transparent/NavalSpikeER.webp?v=4ad09f6c",
+    "flagUrl": "/images/flags-4x/Israel_Thumbnail.png",
+    "countryString": "Israel",
+    "imageUrl": "/sprites-4x/NavalSpikeER.png",
+    "countrySlug": "israel",
+    "compositeSquareImageUrl": "images/subsystem-square-composite/NavalSpikeER.jpeg?v=8335ef55",
+    "compositeImageUrl": "images/subsystem-composite/NavalSpikeER.jpeg?v=aa37c17b",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/NavalSpikeER.jpeg?v=aa37c17b"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/NavalSpikeER.jpeg?v=8335ef55"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/NavalSpikeER.webp?v=4ad09f6c"
+    },
+    "keywords": null,
+    "weapons": [
+        {
+            "id": "NavalSpikeER",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 5.333333333333332,
+                        "formatted": "5.33"
+                    },
+                    "max": {
+                        "raw": 6.933333333333332,
+                        "formatted": "6.93"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 3,
+                        "formatted": "3"
+                    },
+                    "max": {
+                        "raw": 3,
+                        "formatted": "3"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0.2,
+                        "formatted": "0.2"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.2,
+                        "formatted": "0.2"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 7000,
+                        "formatted": "7 000"
+                    },
+                    "max": {
+                        "raw": 9100,
+                        "formatted": "9 100"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 7000,
+                        "formatted": "7 000"
+                    },
+                    "max": {
+                        "raw": 9100,
+                        "formatted": "9 100"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 8,
+                        "formatted": "8"
+                    },
+                    "max": {
+                        "raw": 5.6,
+                        "formatted": "5.6"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 349.8920082,
+                        "formatted": "349.89"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 349.8920082,
+                        "formatted": "349.89"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 29.15766735,
+                        "formatted": "29.16"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 29.15766735,
+                        "formatted": "29.16"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 35,
+                        "formatted": "35"
+                    },
+                    "max": {
+                        "raw": 35,
+                        "formatted": "35"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": 75,
+                        "formatted": "75"
+                    },
+                    "max": {
+                        "raw": 75,
+                        "formatted": "75"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 100,
+                        "formatted": "100"
+                    },
+                    "max": {
+                        "raw": 100,
+                        "formatted": "100"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 500,
+                        "formatted": "500"
+                    },
+                    "max": {
+                        "raw": 500,
+                        "formatted": "500"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 1.5,
+                        "formatted": "1.5"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 1.5,
+                        "formatted": "1.5"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 16,
+                        "formatted": "16"
+                    },
+                    "max": {
+                        "raw": 24,
+                        "formatted": "24"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 150000,
+                        "formatted": "150 000"
+                    },
+                    "max": {
+                        "raw": 273000,
+                        "formatted": "273 000"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 0.4,
+                        "formatted": "0.4"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.4,
+                        "formatted": "0.4"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 21000,
+                        "formatted": "21 000"
+                    },
+                    "max": {
+                        "raw": 27300,
+                        "formatted": "27 300"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 336000,
+                        "formatted": "336 000"
+                    },
+                    "max": {
+                        "raw": 336000,
+                        "formatted": "336 000"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 126.4,
+                        "formatted": "126.4"
+                    },
+                    "max": {
+                        "raw": 126.4,
+                        "formatted": "126.4"
+                    }
+                }
+            },
+            "lockTimeMax": 1.5,
+            "susceptibleToCountermeasuresBoolean": false,
+            "susceptibleToCountermeasuresString": "No",
+            "burstDamageInt": 21000,
+            "burstDamageString": "21 000",
+            "dpm": 150000
+        }
+    ],
+    "subsystemTypeStringSecondary": null,
+    "totalDpm": 150000,
+    "totalDpmString": "150 000",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 21000,
+                "formatted": "21 000"
+            },
+            "max": {
+                "raw": 27300,
+                "formatted": "27 300"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 336000,
+                "formatted": "336 000"
+            }
+        }
+    },
+    "hash": "49useb71",
+    "url": "naval-spike-er-49useb71",
+    "fullUrl": "/modules/missile-battery/naval-spike-er-49useb71",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": 2500,
+    "sellPriceValueString": "2 500",
+    "sellPriceUnitString": "Gold",
+    "sellPriceUnitSlug": "gold",
+    "i18n": {
+        "name": {
+            "zh-hans": "海长钉ER",
+            "zh-hant": "海長釘ER"
+        },
+        "description": {
+            "zh-hans": "以色列陆军著名“长钉”导弹舰载改进型。该导弹具有快速锁定及装填能力，但飞行速度较慢，射程适中。可无视热诱。",
+            "zh-hant": "以色列陸軍著名\"長釘\"導彈艦載改良型。該飛彈具有快速鎖定及裝填能力，但飛行速度較慢，射程適中。可無視熱誘。",
+            "id": "Modifikasi maritim dari rudal Spike terkenal milik tentara Israel. Memiliki pengenalan target dan reload cepat, sementara efektif pada jangkauan menengah karena kecepatan yang biasa-biasa saja. Dapat mengabaikan umpan panas.",
+            "ru": "Морская модификация знаменитой ракеты Spike армии Израиля. Имеет быстрый захват цели и перезарядку, будучи эффективной на средних дистанциях из-за своей посредственной скорости. Может игнорировать тепловые ловушки.",
+            "ko": "이스라엘 군의 유명한 Spike 미사일의 해상용 버전. 비행 속도는 다소 느림에도 불구하고 표적 락온 시간과 재장전 시간이 짧아 중거리에서 효과적이다. 기만체 면역 특성을 지녔다.",
+            "ja": "イスラエル軍の有名なスパイク・ミサイルを海戦用に改良したバージョン。目標捕捉およびリロードが高速で、中速ではあるものの中距離での運用に適している。ヒートデコイを無視して命中できる性能を備えている。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [],
+    "shipsWithSubsystem": [],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": true,
+    "obtainViaSlug": [
+        "market",
+        "battlepass"
+    ],
+    "obtainViaString": [
+        "Market",
+        "Battle Pass"
+    ],
+    "_obtainVia": [
+        {
+            "slug": "market",
+            "string": "Market"
+        }
+    ],
+    "addedTimestamp": 1751328001
+}

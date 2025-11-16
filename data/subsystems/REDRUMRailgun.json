@@ -1,0 +1,499 @@
+{
+    "name": "RDR Railgun (150mm)",
+    "id": "REDRUMRailgun",
+    "description": "Single-barrel railgun. The use of modern materials increased barrel length and reduced weight, providing the railgun with high accuracy and accelerated horizontal rotation.",
+    "subsystemTypeInt": 1,
+    "itemClassInt": 1,
+    "subsystemTypeString": "Cannon",
+    "subsystemTypeStringPlural": "Cannons",
+    "subsystemTypeSlug": "cannon",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": null,
+    "subclassTypeString": null,
+    "subclassTypeSlug": null,
+    "isAircraftModule": false,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": true,
+    "isAlpha": false,
+    "hidden": true,
+    "allowed": true,
+    "canTargetSlug": [
+        "surface"
+    ],
+    "canTargetString": [
+        "Surface"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 4,
+    "rarityTypeString": "Legendary",
+    "rarityTypeSlug": "legendary",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 2,
+    "tierString": "III",
+    "tierSlug": "3",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "rdr-railgun-150mm",
+    "icon": "REDRUMRailgun",
+    "transparentImageUrl": "/images/sprites-2024-transparent/REDRUMRailgun.webp?v=5cda1f1a",
+    "flagUrl": "/images/flags-4x/PanSpatial_Thumbnail.png",
+    "countryString": "Pan Spatial",
+    "imageUrl": "/sprites-4x/REDRUMRailgun.png",
+    "countrySlug": "pan-spatial",
+    "compositeSquareImageUrl": "images/subsystem-square-composite/REDRUMRailgun.jpeg?v=c1227204",
+    "compositeImageUrl": "images/subsystem-composite/REDRUMRailgun.jpeg?v=f630c949",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/REDRUMRailgun.jpeg?v=f630c949"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/REDRUMRailgun.jpeg?v=c1227204"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/REDRUMRailgun.webp?v=5cda1f1a"
+    },
+    "keywords": "RDR Railgun (150мм)",
+    "weapons": [
+        {
+            "id": "REDRUMRailgun",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 13.333333333333332,
+                        "formatted": "13.33"
+                    },
+                    "max": {
+                        "raw": 17.333333333333332,
+                        "formatted": "17.33"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 2,
+                        "formatted": "2"
+                    },
+                    "max": {
+                        "raw": 2,
+                        "formatted": "2"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0.35,
+                        "formatted": "0.35"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.35,
+                        "formatted": "0.35"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": "Automatic [firing type]",
+                        "formatted": "Automatic [firing type]"
+                    },
+                    "max": {
+                        "raw": "Automatic [firing type]",
+                        "formatted": "Automatic [firing type]"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0.2,
+                        "formatted": 20
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0.2,
+                        "formatted": 20
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 9000,
+                        "formatted": "9 000"
+                    },
+                    "max": {
+                        "raw": 11700,
+                        "formatted": "11 700"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 9900,
+                        "formatted": "9 900"
+                    },
+                    "max": {
+                        "raw": 12870,
+                        "formatted": "12 870"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 8.2,
+                        "formatted": "8.2"
+                    },
+                    "max": {
+                        "raw": 5.74,
+                        "formatted": "5.74"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 971.922245,
+                        "formatted": "971.92"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 971.922245,
+                        "formatted": "971.92"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 971.922245,
+                        "formatted": "971.92"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 971.922245,
+                        "formatted": "971.92"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 100,
+                        "formatted": "100"
+                    },
+                    "max": {
+                        "raw": 100,
+                        "formatted": "100"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 25,
+                        "formatted": "25"
+                    },
+                    "max": {
+                        "raw": 25,
+                        "formatted": "25"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 138947.36842105264,
+                        "formatted": "138 947"
+                    },
+                    "max": {
+                        "raw": 253596.0591133005,
+                        "formatted": "253 596"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 0.35,
+                        "formatted": "0.35"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.35,
+                        "formatted": "0.35"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 19800,
+                        "formatted": "19 800"
+                    },
+                    "max": {
+                        "raw": 25740,
+                        "formatted": "25 740"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 19800,
+                        "formatted": "19 800"
+                    },
+                    "max": {
+                        "raw": 19800,
+                        "formatted": "19 800"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 0.35,
+                        "formatted": "0.35"
+                    },
+                    "max": {
+                        "raw": 0.35,
+                        "formatted": "0.35"
+                    }
+                }
+            },
+            "lockTimeMax": 0,
+            "susceptibleToCountermeasuresBoolean": false,
+            "susceptibleToCountermeasuresString": "No",
+            "burstDamageInt": 19800,
+            "burstDamageString": "19 800",
+            "dpm": 138947.36842105264
+        }
+    ],
+    "subsystemTypeStringSecondary": null,
+    "totalDpm": 138947.36842105264,
+    "totalDpmString": "138 947",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 19800,
+                "formatted": "19 800"
+            },
+            "max": {
+                "raw": 25740,
+                "formatted": "25 740"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 19800,
+                "formatted": "19 800"
+            }
+        }
+    },
+    "hash": "3umxlkkq",
+    "url": "rdr-railgun-150mm-3umxlkkq",
+    "fullUrl": "/modules/cannon/rdr-railgun-150mm-3umxlkkq",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": null,
+    "sellPriceValueString": null,
+    "sellPriceUnitString": null,
+    "sellPriceUnitSlug": null,
+    "i18n": {
+        "name": {
+            "zh-hans": "红朗姆轨道炮(150 mm)",
+            "zh-hant": "紅朗姆電磁炮(150 mm)",
+            "ru": "RDR Railgun (150мм)",
+            "ja": "RDR Railgun (150 mm)"
+        },
+        "description": {
+            "zh-hans": "单管轨道炮。现代材料的应用提升了炮管长度，减轻了重量，为该轨道炮提供了高精度和更快的炮塔转速。",
+            "zh-hant": "單管電磁炮。 現代材料的應用增長了砲管長度，減輕了重量，為該軌道炮提供了高精度和更快的砲塔轉速。",
+            "id": "Railgun laras tunggal. Penggunaan material modern menambah panjang laras dan mengurangi bobot, sehingga railgun memiliki akurasi tinggi dan rotasi horizontal yang dipercepat.",
+            "ru": "Одноствольное рельсовое орудие. За счет применения передовых материалов удалось увеличить длину ствола и сократить вес, что дает орудию филигранную точность при стрельбе и ускоренное наведение по горизонтали.",
+            "ko": "단일 구경 레일건. 현대식 재질을 사용하여 포신 길이 연장과 감량을 동시에 이뤄, 높은 정확도와 수평 회전 속도를 자랑한다.",
+            "ja": "単装レールガン。最新の素材により銃身長が増加、重量が軽減されレールガンに高精度と加速された水平回転を提供可能。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [],
+    "shipsWithSubsystem": [
+        "REDRUM"
+    ],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [],
+    "obtainViaString": [],
+    "_obtainVia": [],
+    "addedTimestamp": 1704067201
+}

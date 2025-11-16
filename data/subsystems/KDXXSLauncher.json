@@ -1,0 +1,503 @@
+{
+    "name": "KDDX-S Launcher (130mm)",
+    "id": "KDXXSLauncher",
+    "description": "South Korean experimental all-weather multi-purpose system that can operate against air, surface and underwater targets.",
+    "subsystemTypeInt": 1,
+    "itemClassInt": 3,
+    "subsystemTypeString": "Grenade launcher",
+    "subsystemTypeStringPlural": "Grenade launchers",
+    "subsystemTypeSlug": "grenade-launcher",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": null,
+    "subclassTypeString": null,
+    "subclassTypeSlug": null,
+    "isAircraftModule": false,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": true,
+    "isAlpha": false,
+    "hidden": true,
+    "allowed": true,
+    "canTargetSlug": [
+        "air",
+        "surface",
+        "underwater"
+    ],
+    "canTargetString": [
+        "Air",
+        "Surface",
+        "Underwater"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 4,
+    "rarityTypeString": "Legendary",
+    "rarityTypeSlug": "legendary",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 2,
+    "tierString": "III",
+    "tierSlug": "3",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "kddx-s-launcher-130mm",
+    "icon": "KDXXSLauncher",
+    "transparentImageUrl": "/images/sprites-2024-transparent/KDXXSLauncher.webp?v=590bba00",
+    "flagUrl": "/images/flags-4x/Korea_Thumbnail.png",
+    "countryString": "South Korea",
+    "imageUrl": "/sprites-4x/KDXXSLauncher.png",
+    "countrySlug": "south-korea",
+    "compositeSquareImageUrl": "images/subsystem-square-composite/KDXXSLauncher.jpeg?v=e4b776a4",
+    "compositeImageUrl": "images/subsystem-composite/KDXXSLauncher.jpeg?v=185c5531",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/KDXXSLauncher.jpeg?v=185c5531"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/KDXXSLauncher.jpeg?v=e4b776a4"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/KDXXSLauncher.webp?v=590bba00"
+    },
+    "keywords": "KDDX-S Launcher (130мм)",
+    "weapons": [
+        {
+            "id": "KDXXSLauncher",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 6.333333333333332,
+                        "formatted": "6.33"
+                    },
+                    "max": {
+                        "raw": 8.23333333333333,
+                        "formatted": "8.23"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 3,
+                        "formatted": "3"
+                    },
+                    "max": {
+                        "raw": 3,
+                        "formatted": "3"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0.25,
+                        "formatted": "0.25"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.25,
+                        "formatted": "0.25"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": "Automatic [firing type]",
+                        "formatted": "Automatic [firing type]"
+                    },
+                    "max": {
+                        "raw": "Automatic [firing type]",
+                        "formatted": "Automatic [firing type]"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 7000,
+                        "formatted": "7 000"
+                    },
+                    "max": {
+                        "raw": 9100,
+                        "formatted": "9 100"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 7000,
+                        "formatted": "7 000"
+                    },
+                    "max": {
+                        "raw": 9100,
+                        "formatted": "9 100"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 7.5,
+                        "formatted": "7.5"
+                    },
+                    "max": {
+                        "raw": 5.25,
+                        "formatted": "5.25"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 349.8920082,
+                        "formatted": "349.89"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 349.8920082,
+                        "formatted": "349.89"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 38.8768898,
+                        "formatted": "38.88"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 38.8768898,
+                        "formatted": "38.88"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 75,
+                        "formatted": "75"
+                    },
+                    "max": {
+                        "raw": 75,
+                        "formatted": "75"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": 100,
+                        "formatted": "100"
+                    },
+                    "max": {
+                        "raw": 100,
+                        "formatted": "100"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 100,
+                        "formatted": "100"
+                    },
+                    "max": {
+                        "raw": 100,
+                        "formatted": "100"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 35,
+                        "formatted": "35"
+                    },
+                    "max": {
+                        "raw": 35,
+                        "formatted": "35"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 0.25,
+                        "formatted": "0.25"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.25,
+                        "formatted": "0.25"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 14,
+                        "formatted": "14"
+                    },
+                    "max": {
+                        "raw": 21,
+                        "formatted": "21"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 157500,
+                        "formatted": "157 500"
+                    },
+                    "max": {
+                        "raw": 284869.5652173913,
+                        "formatted": "284 870"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 0.5,
+                        "formatted": "0.5"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.5,
+                        "formatted": "0.5"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 21000,
+                        "formatted": "21 000"
+                    },
+                    "max": {
+                        "raw": 27300,
+                        "formatted": "27 300"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 294000,
+                        "formatted": "294 000"
+                    },
+                    "max": {
+                        "raw": 294000,
+                        "formatted": "294 000"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 104.5,
+                        "formatted": "104.5"
+                    },
+                    "max": {
+                        "raw": 104.5,
+                        "formatted": "104.5"
+                    }
+                }
+            },
+            "lockTimeMax": 0.25,
+            "susceptibleToCountermeasuresBoolean": true,
+            "susceptibleToCountermeasuresString": "Yes",
+            "burstDamageInt": 21000,
+            "burstDamageString": "21 000",
+            "dpm": 157500
+        }
+    ],
+    "subsystemTypeStringSecondary": null,
+    "totalDpm": 157500,
+    "totalDpmString": "157 500",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 21000,
+                "formatted": "21 000"
+            },
+            "max": {
+                "raw": 27300,
+                "formatted": "27 300"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 294000,
+                "formatted": "294 000"
+            }
+        }
+    },
+    "hash": "5zv3f192",
+    "url": "kddx-s-launcher-130mm-5zv3f192",
+    "fullUrl": "/modules/grenade-launcher/kddx-s-launcher-130mm-5zv3f192",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": null,
+    "sellPriceValueString": null,
+    "sellPriceUnitString": null,
+    "sellPriceUnitSlug": null,
+    "i18n": {
+        "name": {
+            "zh-hans": "KDDX-S火箭炮(130 mm)",
+            "zh-hant": "KDDX-S多用途火箭炮(130 mm)",
+            "ru": "KDDX-S Launcher (130мм)",
+            "ja": "KDDX-S Launcher (130 mm)"
+        },
+        "description": {
+            "zh-hans": "韩国实验性全天候多用途发射系统，可用于对抗空中、水面及水下目标。",
+            "zh-hant": "韓國實驗性全天候多用途防空系統。 其可用於應對水面目標。",
+            "id": "Sistem multiguna segala cuaca eksperimental Korea Selatan yang dapat beroperasi melawan target udara, permukaan, dan bawah air.",
+            "ru": "Южнокорейский экспериментальный многоцелевой всепогодный комплекс, который может вести огонь против воздушных, надводных и подводных целей.",
+            "ko": "다목적 전천후 실험적 대한민국의 로켓발사기. 적 항공기, 수상함, 잠수함 모두 공격 가능.",
+            "ja": "韓国の実験用全天候型多目的システム。空中、水上、水中の目標に対して運用可能。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [],
+    "shipsWithSubsystem": [
+        "KDDXS"
+    ],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [],
+    "obtainViaString": [],
+    "_obtainVia": [],
+    "addedTimestamp": 1712880001
+}

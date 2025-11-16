@@ -1,0 +1,500 @@
+{
+    "name": "SMART Launcher (300 mm)",
+    "id": "Frigate_SMART4000_SmartLauncher",
+    "description": "A unique Spanish grenade launcher. It has a large ammunition stack and fast projectile speed. Capable of engaging surface and underwater targets.",
+    "subsystemTypeInt": 1,
+    "itemClassInt": 3,
+    "subsystemTypeString": "Grenade launcher",
+    "subsystemTypeStringPlural": "Grenade launchers",
+    "subsystemTypeSlug": "grenade-launcher",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": null,
+    "subclassTypeString": null,
+    "subclassTypeSlug": null,
+    "isAircraftModule": false,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": true,
+    "isAlpha": false,
+    "hidden": true,
+    "allowed": true,
+    "canTargetSlug": [
+        "surface",
+        "underwater"
+    ],
+    "canTargetString": [
+        "Surface",
+        "Underwater"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 4,
+    "rarityTypeString": "Legendary",
+    "rarityTypeSlug": "legendary",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 2,
+    "tierString": "III",
+    "tierSlug": "3",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "smart-launcher-300-mm",
+    "icon": "SMART4000Launcher",
+    "transparentImageUrl": "/images/sprites-2024-transparent/SMART4000Launcher.webp?v=847ae7b4",
+    "flagUrl": "/images/flags-4x/Spain_Thumbnail.png",
+    "countryString": "Spain",
+    "imageUrl": "/sprites-4x/SMART4000Launcher.png",
+    "countrySlug": "spain",
+    "compositeSquareImageUrl": "images/subsystem-square-composite/Frigate_SMART4000_SmartLauncher.jpeg?v=c3647e4c",
+    "compositeImageUrl": "images/subsystem-composite/Frigate_SMART4000_SmartLauncher.jpeg?v=0198e885",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/Frigate_SMART4000_SmartLauncher.jpeg?v=0198e885"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/Frigate_SMART4000_SmartLauncher.jpeg?v=c3647e4c"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/SMART4000Launcher.webp?v=847ae7b4"
+    },
+    "keywords": null,
+    "weapons": [
+        {
+            "id": "Frigate_SMART4000_SmartLauncher",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 6.666666666666666,
+                        "formatted": "6.67"
+                    },
+                    "max": {
+                        "raw": 8.666666666666666,
+                        "formatted": "8.67"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 4,
+                        "formatted": "4"
+                    },
+                    "max": {
+                        "raw": 4,
+                        "formatted": "4"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0.32,
+                        "formatted": "0.32"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.32,
+                        "formatted": "0.32"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": "Automatic [firing type]",
+                        "formatted": "Automatic [firing type]"
+                    },
+                    "max": {
+                        "raw": "Automatic [firing type]",
+                        "formatted": "Automatic [firing type]"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 30,
+                        "formatted": "30"
+                    },
+                    "max": {
+                        "raw": 30,
+                        "formatted": "30"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0.1,
+                        "formatted": "0.1"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0.1,
+                        "formatted": "0.1"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 6000,
+                        "formatted": "6 000"
+                    },
+                    "max": {
+                        "raw": 7800,
+                        "formatted": "7 800"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 6000,
+                        "formatted": "6 000"
+                    },
+                    "max": {
+                        "raw": 7800,
+                        "formatted": "7 800"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 8,
+                        "formatted": "8"
+                    },
+                    "max": {
+                        "raw": 5.6,
+                        "formatted": "5.6"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 544.2764572,
+                        "formatted": "544.28"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 544.2764572,
+                        "formatted": "544.28"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 544.2764572,
+                        "formatted": "544.28"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 544.2764572,
+                        "formatted": "544.28"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 100,
+                        "formatted": "100"
+                    },
+                    "max": {
+                        "raw": 100,
+                        "formatted": "100"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 18,
+                        "formatted": "18"
+                    },
+                    "max": {
+                        "raw": 18,
+                        "formatted": "18"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 19,
+                        "formatted": "19"
+                    },
+                    "max": {
+                        "raw": 29,
+                        "formatted": "29"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 161517.85714285713,
+                        "formatted": "161 518"
+                    },
+                    "max": {
+                        "raw": 286463.4146341464,
+                        "formatted": "286 463"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 0.96,
+                        "formatted": "0.96"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.96,
+                        "formatted": "0.96"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 24120,
+                        "formatted": "24 120"
+                    },
+                    "max": {
+                        "raw": 31320,
+                        "formatted": "31 320"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 458280,
+                        "formatted": "458 280"
+                    },
+                    "max": {
+                        "raw": 458280,
+                        "formatted": "458 280"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 162.24,
+                        "formatted": "162.24"
+                    },
+                    "max": {
+                        "raw": 162.24,
+                        "formatted": "162.24"
+                    }
+                }
+            },
+            "lockTimeMax": 0,
+            "susceptibleToCountermeasuresBoolean": false,
+            "susceptibleToCountermeasuresString": "No",
+            "burstDamageInt": 24120,
+            "burstDamageString": "24 120",
+            "dpm": 161517.85714285713
+        }
+    ],
+    "subsystemTypeStringSecondary": null,
+    "totalDpm": 161517.85714285713,
+    "totalDpmString": "161 518",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 24120,
+                "formatted": "24 120"
+            },
+            "max": {
+                "raw": 31320,
+                "formatted": "31 320"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 458280,
+                "formatted": "458 280"
+            }
+        }
+    },
+    "hash": "546qrvbi",
+    "url": "smart-launcher-300-mm-546qrvbi",
+    "fullUrl": "/modules/grenade-launcher/smart-launcher-300-mm-546qrvbi",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": null,
+    "sellPriceValueString": null,
+    "sellPriceUnitString": null,
+    "sellPriceUnitSlug": null,
+    "i18n": {
+        "name": {
+            "zh-hans": "SMART火箭炮(300 mm)",
+            "zh-hant": "SMART火箭炮(300 mm)",
+            "ru": "SMART Launcher (300 мм)"
+        },
+        "description": {
+            "zh-hans": "西班牙特种火箭炮。其拥有庞大弹药容量和较快弹速，能够攻击水面及水下目标。",
+            "zh-hant": "西班牙特種火箭彈發射器。擁有大量彈藥儲存與高速彈體速度，能夠攻擊水面與水下目標。",
+            "id": "Peluncur granat unik dari Spanyol. Memiliki tumpukan amunisi yang besar dan kecepatan proyektil yang tinggi. Mampu menyerang target permukaan dan bawah air.",
+            "ru": "Уникальная испанская пусковая установка. Имеет большой боезапас и отличную скорость снарядов. Способна поражать надводные и подводные цели.",
+            "ko": "스페인에서 만든 독특한 로켓 발사기. 다량의 로켓을 발사하며 탄속이 빠르다. 해상 및 수중 표적에 모두 대응 가능하다.",
+            "ja": "スペイン製の特殊なグレネードランチャーです。弾薬数が多く、発射速度が速いのが特徴で、水上および水中の目標に攻撃可能です。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [],
+    "shipsWithSubsystem": [
+        "SMART4000"
+    ],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [],
+    "obtainViaString": [],
+    "_obtainVia": [],
+    "addedTimestamp": 1751328001
+}

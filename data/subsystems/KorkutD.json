@@ -1,0 +1,519 @@
+{
+    "name": "Korkut-D (35 mm)",
+    "id": "KorkutD",
+    "description": "Anti-aircraft system, installed in the cannon slot. Can fire at air targets and ships. The guidance system allows you to automatically aim the gun at the target without the need for precise aiming.",
+    "subsystemTypeInt": 1,
+    "itemClassInt": 1,
+    "subsystemTypeString": "Cannon",
+    "subsystemTypeStringPlural": "Cannons",
+    "subsystemTypeSlug": "cannon",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": null,
+    "subclassTypeString": null,
+    "subclassTypeSlug": null,
+    "isAircraftModule": false,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": true,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": true,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": true,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": false,
+    "isAlpha": false,
+    "hidden": false,
+    "allowed": true,
+    "canTargetSlug": [
+        "surface",
+        "air"
+    ],
+    "canTargetString": [
+        "Surface",
+        "Air"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 2,
+    "rarityTypeString": "Rare",
+    "rarityTypeSlug": "rare",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 14,
+    "tierInt": 1,
+    "tierString": "II",
+    "tierSlug": "2",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "korkut-d-35-mm",
+    "icon": "KorkutD",
+    "transparentImageUrl": "/images/sprites-2024-transparent/KorkutD.webp?v=22675e5a",
+    "flagUrl": "/images/flags-4x/Turkish_Thumbnail.png",
+    "countryString": "Turkey",
+    "imageUrl": "/sprites-4x/KorkutD.png",
+    "countrySlug": "turkey",
+    "compositeSquareImageUrl": "images/subsystem-square-composite/KorkutD.jpeg?v=77e9beae",
+    "compositeImageUrl": "images/subsystem-composite/KorkutD.jpeg?v=31ff0b00",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/KorkutD.jpeg?v=31ff0b00"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/KorkutD.jpeg?v=77e9beae"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/KorkutD.webp?v=22675e5a"
+    },
+    "keywords": "Коркут-Д (35мм)",
+    "weapons": [
+        {
+            "id": "KorkutD",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 4,
+                        "formatted": "4"
+                    },
+                    "max": {
+                        "raw": 5.2,
+                        "formatted": "5.2"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 100,
+                        "formatted": "100"
+                    },
+                    "max": {
+                        "raw": 100,
+                        "formatted": "100"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0.1,
+                        "formatted": "0.1"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.1,
+                        "formatted": "0.1"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": "Semi-automatic",
+                        "formatted": "Semi-automatic"
+                    },
+                    "max": {
+                        "raw": "Semi-automatic",
+                        "formatted": "Semi-automatic"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0.5,
+                        "formatted": 50
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0.5,
+                        "formatted": 50
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 500,
+                        "formatted": "500"
+                    },
+                    "max": {
+                        "raw": 650,
+                        "formatted": "650"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 625,
+                        "formatted": "625"
+                    },
+                    "max": {
+                        "raw": 812.5,
+                        "formatted": "813"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 12,
+                        "formatted": "12"
+                    },
+                    "max": {
+                        "raw": 8.4,
+                        "formatted": "8.4"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 971.922245,
+                        "formatted": "971.92"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 971.922245,
+                        "formatted": "971.92"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 680.3455715,
+                        "formatted": "680.35"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 680.3455715,
+                        "formatted": "680.35"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 15,
+                        "formatted": "15"
+                    },
+                    "max": {
+                        "raw": 15,
+                        "formatted": "15"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 80,
+                        "formatted": "80"
+                    },
+                    "max": {
+                        "raw": 80,
+                        "formatted": "80"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 7,
+                        "formatted": "7"
+                    },
+                    "max": {
+                        "raw": 7,
+                        "formatted": "7"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 170454.54545454547,
+                        "formatted": "170 455"
+                    },
+                    "max": {
+                        "raw": 264945.6521739131,
+                        "formatted": "264 946"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 10,
+                        "formatted": "10"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 10,
+                        "formatted": "10"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 62500,
+                        "formatted": "62 500"
+                    },
+                    "max": {
+                        "raw": 81250,
+                        "formatted": "81 250"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 62500,
+                        "formatted": "62 500"
+                    },
+                    "max": {
+                        "raw": 62500,
+                        "formatted": "62 500"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 10,
+                        "formatted": "10"
+                    },
+                    "max": {
+                        "raw": 10,
+                        "formatted": "10"
+                    }
+                }
+            },
+            "lockTimeMax": 0,
+            "susceptibleToCountermeasuresBoolean": false,
+            "susceptibleToCountermeasuresString": "No",
+            "burstDamageInt": 62500,
+            "burstDamageString": "62 500",
+            "dpm": 170454.54545454547
+        }
+    ],
+    "subsystemTypeStringSecondary": null,
+    "totalDpm": 170454.54545454547,
+    "totalDpmString": "170 455",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 62500,
+                "formatted": "62 500"
+            },
+            "max": {
+                "raw": 81250,
+                "formatted": "81 250"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 62500,
+                "formatted": "62 500"
+            }
+        }
+    },
+    "hash": "94ue4z9q",
+    "url": "korkut-d-35-mm-94ue4z9q",
+    "fullUrl": "/modules/cannon/korkut-d-35-mm-94ue4z9q",
+    "priceValueInt": 250,
+    "priceValueString": "250",
+    "priceUnitSlug": "gold",
+    "priceUnitString": "Gold",
+    "sellPriceValueInt": 125,
+    "sellPriceValueString": "125",
+    "sellPriceUnitString": "Gold",
+    "sellPriceUnitSlug": "gold",
+    "i18n": {
+        "name": {
+            "zh-hans": "科库特-D(35mm)",
+            "zh-hant": "科庫特-D(35mm)",
+            "ru": "Korkut-D (35 мм)"
+        },
+        "description": {
+            "zh-hans": "防空系统，安装在主炮位置，可向海、空目标射击。制导系统使您可以自动将舰炮对准目标，而无需精确瞄准。",
+            "zh-hant": "防空系統，安裝在主砲位置。可以向空中目標射擊（而不是向艦船射擊）。制導系統使您可以自動將艦炮對準目標，而無需精確瞄準。",
+            "id": "Sistem pertahanan udara, dipasang di slot meriam. Dapat menembak dan menghancurkan target udara dan kapal. Sistem penargetannya mampu mengarahkan senjata ke target secara otomatis tanpa harus membidik secara manual.",
+            "ru": "Зенитная система, устанавливается в слот пушки. Может вести огонь по воздушным целям, помимо кораблей. Система наведения позволяет автоматически наводить пушку на цель без необходимости точного прицеливания.",
+            "ko": "대포 슬롯에 설치된 대공 시스템. 공중 목표물 (선박이 아님)에 발사 할 수 있다. 안내 시스템을 사용하면 정확한 조준없이 자동으로 목표물에 총을 조준 할 수 있다.",
+            "ja": "航空機を自動追尾、水上艦に対しても効果的な近接武器システム。"
+        }
+    },
+    "purchaseCurrencySlug": "gold",
+    "aircraftWithSubsystem": [],
+    "shipsWithSubsystem": [
+        "Cavour"
+    ],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [
+        "shop",
+        "shop-gold",
+        "gacha",
+        "event-pass"
+    ],
+    "obtainViaString": [
+        "Shop",
+        "Shop (Gold)",
+        "Gacha",
+        "Event Pass"
+    ],
+    "_obtainVia": [
+        {
+            "slug": "shop",
+            "string": "Shop"
+        },
+        {
+            "slug": "shop-gold",
+            "string": "Shop (Gold)"
+        }
+    ],
+    "addedTimestamp": 0
+}

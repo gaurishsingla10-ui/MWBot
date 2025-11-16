@@ -1,0 +1,506 @@
+{
+    "name": "P-500 Bazalt (Nuke)",
+    "id": "P500BazaltNuke",
+    "description": "A variant of the Soviet anti-ship missile equipped with a nuclear warhead. Designed as a tactical nuclear weapon to be highly effective against aircraft carrier formations during high-level conflict escalation at sea.",
+    "subsystemTypeInt": 4,
+    "itemClassInt": 0,
+    "subsystemTypeString": "Missile battery",
+    "subsystemTypeStringPlural": "Missile batteries",
+    "subsystemTypeSlug": "missile-battery",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": 1,
+    "subclassTypeString": "ASM",
+    "subclassTypeSlug": "asm",
+    "isAircraftModule": false,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": false,
+    "isAlpha": false,
+    "hidden": false,
+    "allowed": true,
+    "canTargetSlug": [
+        "surface"
+    ],
+    "canTargetString": [
+        "Surface"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 4,
+    "rarityTypeString": "Legendary",
+    "rarityTypeSlug": "legendary",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 2,
+    "tierString": "III",
+    "tierSlug": "3",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "p-500-bazalt-nuke",
+    "icon": "P500BazaltNuke",
+    "transparentImageUrl": "/images/sprites-2024-transparent/P500BazaltNuke.webp?v=e28019fb",
+    "flagUrl": "/images/flags-4x/Russia_Thumbnail.png",
+    "countryString": "Russia",
+    "imageUrl": "/sprites-4x/P500BazaltNuke.png",
+    "countrySlug": "russia",
+    "compositeSquareImageUrl": "images/subsystem-square-composite/P500BazaltNuke.jpeg?v=56395454",
+    "compositeImageUrl": "images/subsystem-composite/P500BazaltNuke.jpeg?v=b1f93a7a",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/P500BazaltNuke.jpeg?v=b1f93a7a"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/P500BazaltNuke.jpeg?v=56395454"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/P500BazaltNuke.webp?v=e28019fb"
+    },
+    "keywords": "П-500 \"Базальт\" / П500",
+    "weapons": [
+        {
+            "id": "P500BazaltNuke",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 11.333333333333332,
+                        "formatted": "11.33"
+                    },
+                    "max": {
+                        "raw": 14.73333333333333,
+                        "formatted": "14.73"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 10000,
+                        "formatted": "10 000"
+                    },
+                    "max": {
+                        "raw": 10000,
+                        "formatted": "10 000"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0.4666666666666666,
+                        "formatted": "0.47"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0.4666666666666666,
+                        "formatted": "0.47"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 27000,
+                        "formatted": "27 000"
+                    },
+                    "max": {
+                        "raw": 35100,
+                        "formatted": "35 100"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 27000,
+                        "formatted": "27 000"
+                    },
+                    "max": {
+                        "raw": 35100,
+                        "formatted": "35 100"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 15,
+                        "formatted": "15"
+                    },
+                    "max": {
+                        "raw": 10.5,
+                        "formatted": "10.5"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 485.9611225,
+                        "formatted": "485.96"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 485.9611225,
+                        "formatted": "485.96"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 77.7537796,
+                        "formatted": "77.75"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 77.7537796,
+                        "formatted": "77.75"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 80,
+                        "formatted": "80"
+                    },
+                    "max": {
+                        "raw": 80,
+                        "formatted": "80"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": 250,
+                        "formatted": "250"
+                    },
+                    "max": {
+                        "raw": 250,
+                        "formatted": "250"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 3,
+                        "formatted": "3"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 3,
+                        "formatted": "3"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 10,
+                        "formatted": "10"
+                    },
+                    "max": {
+                        "raw": 15,
+                        "formatted": "15"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 148000,
+                        "formatted": "148 000"
+                    },
+                    "max": {
+                        "raw": 257714.28571428574,
+                        "formatted": "257 714"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 37000,
+                        "formatted": "37 000"
+                    },
+                    "max": {
+                        "raw": 45100,
+                        "formatted": "45 100"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 370000,
+                        "formatted": "370 000"
+                    },
+                    "max": {
+                        "raw": 370000,
+                        "formatted": "370 000"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 135,
+                        "formatted": "135"
+                    },
+                    "max": {
+                        "raw": 135,
+                        "formatted": "135"
+                    }
+                }
+            },
+            "lockTimeMax": 3,
+            "susceptibleToCountermeasuresBoolean": true,
+            "susceptibleToCountermeasuresString": "Yes",
+            "burstDamageInt": 37000,
+            "burstDamageString": "37 000",
+            "dpm": 148000
+        }
+    ],
+    "subsystemTypeStringSecondary": null,
+    "totalDpm": 148000,
+    "totalDpmString": "148 000",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 37000,
+                "formatted": "37 000"
+            },
+            "max": {
+                "raw": 45100,
+                "formatted": "45 100"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 370000,
+                "formatted": "370 000"
+            }
+        }
+    },
+    "hash": "d4pydxoz",
+    "url": "p-500-bazalt-nuke-d4pydxoz",
+    "fullUrl": "/modules/missile-battery/p-500-bazalt-nuke-d4pydxoz",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": 5000000,
+    "sellPriceValueString": "5 000 000",
+    "sellPriceUnitString": "Dollars",
+    "sellPriceUnitSlug": "dollars",
+    "i18n": {
+        "name": {
+            "zh-hans": "P-500\"玄武岩(核)",
+            "zh-hant": "P-500 玄武岩(核)",
+            "ru": "P-500 Bazalt (Ядерная БЧ)",
+            "ko": "P-500 Bazalt (핵탄두)"
+        },
+        "description": {
+            "zh-hans": "苏联反舰导弹核战斗部改型。其作为一型战术核武器，旨在在海上冲突高度升级期间对敌方航母战斗群进行有效打击。",
+            "zh-hant": "配備有核彈頭的蘇聯反艦導彈變體。它被設計為一種戰術核武器，在海上高層衝突升級期間對航空母艦編隊具有高度效果。",
+            "id": "Varian dari rudal anti-kapal Soviet yang dilengkapi hulu ledak nuklir. Dirancang sebagai senjata nuklir taktis yang sangat efektif melawan formasi kapal induk selama eskalasi konflik tingkat tinggi di laut.",
+            "ru": "Вариант советской противокорабельной ракеты с ядерной боеголовкой. Является тактическим ядерным оружием, предназначенным для крайне эффективного поражения авианосных соединений в период высокого уровня эскалации конфликта на море.",
+            "ko": "구소련 대함 미사일로, 핵탄두가 탑재되어 있다. 해상 대립 및 갈등 상황이 고조될 경우, 항공모함 편대를 효과적으로 타격하기 위해 설계되었다.",
+            "ja": "ソビエト製の対艦ミサイルで、核弾頭を搭載している。海上でのハイレベルな戦闘に対して非常に効果的な戦術的核兵器として設計されています。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [],
+    "shipsWithSubsystem": [],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [
+        "ranked-store"
+    ],
+    "obtainViaString": [
+        "Ranked Store"
+    ],
+    "_obtainVia": [
+        {
+            "slug": "ranked-store",
+            "string": "Ranked Store"
+        }
+    ],
+    "addedTimestamp": 1740787201
+}

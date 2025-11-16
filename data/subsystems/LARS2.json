@@ -1,0 +1,508 @@
+{
+    "name": "LARS-2 (110 mm)",
+    "id": "LARS2",
+    "description": "German lightweight grenade launcher for medium ranges. It has great accuracy of fire thanks to the FIELD GUARD control system.",
+    "subsystemTypeInt": 1,
+    "itemClassInt": 3,
+    "subsystemTypeString": "Grenade launcher",
+    "subsystemTypeStringPlural": "Grenade launchers",
+    "subsystemTypeSlug": "grenade-launcher",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": null,
+    "subclassTypeString": null,
+    "subclassTypeSlug": null,
+    "isAircraftModule": false,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": true,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": false,
+    "isAlpha": false,
+    "hidden": false,
+    "allowed": true,
+    "canTargetSlug": [
+        "surface",
+        "underwater"
+    ],
+    "canTargetString": [
+        "Surface",
+        "Underwater"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 3,
+    "rarityTypeString": "Epic",
+    "rarityTypeSlug": "epic",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 2,
+    "tierString": "III",
+    "tierSlug": "3",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "lars-2-110-mm",
+    "icon": "LARS2",
+    "transparentImageUrl": "/images/sprites-2024-transparent/LARS2.webp?v=0c604af4",
+    "flagUrl": "/images/flags-4x/German_Thumbnail.png",
+    "countryString": "Germany",
+    "imageUrl": "/sprites-4x/LARS2.png",
+    "countrySlug": "germany",
+    "compositeSquareImageUrl": "images/subsystem-square-composite/LARS2.jpeg?v=b9828f8c",
+    "compositeImageUrl": "images/subsystem-composite/LARS2.jpeg?v=5be02cbb",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/LARS2.jpeg?v=5be02cbb"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/LARS2.jpeg?v=b9828f8c"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/LARS2.webp?v=0c604af4"
+    },
+    "keywords": null,
+    "weapons": [
+        {
+            "id": "LARS2",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 6.666666666666666,
+                        "formatted": "6.67"
+                    },
+                    "max": {
+                        "raw": 8.666666666666666,
+                        "formatted": "8.67"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 12,
+                        "formatted": "12"
+                    },
+                    "max": {
+                        "raw": 12,
+                        "formatted": "12"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0.22,
+                        "formatted": "0.22"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.22,
+                        "formatted": "0.22"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": "Automatic [firing type]",
+                        "formatted": "Automatic [firing type]"
+                    },
+                    "max": {
+                        "raw": "Automatic [firing type]",
+                        "formatted": "Automatic [firing type]"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0.2,
+                        "formatted": 20
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0.2,
+                        "formatted": 20
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 200,
+                        "formatted": "200"
+                    },
+                    "max": {
+                        "raw": 200,
+                        "formatted": "200"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0.16666666666666663,
+                        "formatted": "0.17"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0.16666666666666663,
+                        "formatted": "0.17"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 1600,
+                        "formatted": "1 600"
+                    },
+                    "max": {
+                        "raw": 2080,
+                        "formatted": "2 080"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 1760,
+                        "formatted": "1 760"
+                    },
+                    "max": {
+                        "raw": 2288,
+                        "formatted": "2 288"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 7.5,
+                        "formatted": "7.5"
+                    },
+                    "max": {
+                        "raw": 5.25,
+                        "formatted": "5.25"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 447.08423270000003,
+                        "formatted": "447.08"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 447.08423270000003,
+                        "formatted": "447.08"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 447.08423270000003,
+                        "formatted": "447.08"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 447.08423270000003,
+                        "formatted": "447.08"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 100,
+                        "formatted": "100"
+                    },
+                    "max": {
+                        "raw": 100,
+                        "formatted": "100"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 12,
+                        "formatted": "12"
+                    },
+                    "max": {
+                        "raw": 12,
+                        "formatted": "12"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 16,
+                        "formatted": "16"
+                    },
+                    "max": {
+                        "raw": 24,
+                        "formatted": "24"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 142258.06451612903,
+                        "formatted": "142 258"
+                    },
+                    "max": {
+                        "raw": 233554.10691003912,
+                        "formatted": "233 554"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 2.42,
+                        "formatted": "2.42"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 2.42,
+                        "formatted": "2.42"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 23520,
+                        "formatted": "23 520"
+                    },
+                    "max": {
+                        "raw": 29856,
+                        "formatted": "29 856"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 376320,
+                        "formatted": "376 320"
+                    },
+                    "max": {
+                        "raw": 376320,
+                        "formatted": "376 320"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 151.22,
+                        "formatted": "151.22"
+                    },
+                    "max": {
+                        "raw": 151.22,
+                        "formatted": "151.22"
+                    }
+                }
+            },
+            "lockTimeMax": 0,
+            "susceptibleToCountermeasuresBoolean": false,
+            "susceptibleToCountermeasuresString": "No",
+            "burstDamageInt": 23520,
+            "burstDamageString": "23 520",
+            "dpm": 142258.06451612903
+        }
+    ],
+    "subsystemTypeStringSecondary": null,
+    "totalDpm": 142258.06451612903,
+    "totalDpmString": "142 258",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 23520,
+                "formatted": "23 520"
+            },
+            "max": {
+                "raw": 29856,
+                "formatted": "29 856"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 376320,
+                "formatted": "376 320"
+            }
+        }
+    },
+    "hash": "cgb2jtls",
+    "url": "lars-2-110-mm-cgb2jtls",
+    "fullUrl": "/modules/grenade-launcher/lars-2-110-mm-cgb2jtls",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": 1750,
+    "sellPriceValueString": "1 750",
+    "sellPriceUnitString": "Gold",
+    "sellPriceUnitSlug": "gold",
+    "i18n": {
+        "name": {
+            "zh-hans": "拉尔斯-2(110 mm)",
+            "ru": "LARS-2 (110 мм)"
+        },
+        "description": {
+            "zh-hans": "LARS为“轻型火箭炮系统”缩写。德国轻型中程火箭炮，得益于“战场卫兵”火控系统，其射击精度极高。",
+            "zh-hant": "德國輕型中程火箭炮。得益於'戰場衛兵\"火控系統，其射擊精度極高。",
+            "id": "Pelontar granat ringan Jerman untuk jarak menengah. Memiliki akurasi tembakan yang tinggi berkat sistem kendali FIELD GUARD.",
+            "ru": "Немецкая лёгкая пусковая установка для средних дистанций. Имеет отличную точность ведения огня благодаря системе управления FIELD GUARD.",
+            "ko": "독일산 중거리 경유탄 발사기로, FIELD GUARD 제어 시스템 덕분에 높은 사격 정확도를 자랑한다.",
+            "ja": "ドイツ製の軽量中距離擲弾発射器。FIELD GUARD制御システムにより、優れた射撃精度を誇る。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [],
+    "shipsWithSubsystem": [],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": true,
+    "obtainViaSlug": [
+        "market",
+        "battlepass"
+    ],
+    "obtainViaString": [
+        "Market",
+        "Battle Pass"
+    ],
+    "_obtainVia": [
+        {
+            "slug": "market",
+            "string": "Market"
+        }
+    ],
+    "addedTimestamp": 1759276801
+}

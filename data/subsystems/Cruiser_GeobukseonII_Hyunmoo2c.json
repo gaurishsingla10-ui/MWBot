@@ -1,0 +1,497 @@
+{
+    "name": "Hyunmoo-2C",
+    "id": "Cruiser_GeobukseonII_Hyunmoo2c",
+    "description": "Long-range anti-ship missile developed by South Korea. Flies on a high trajectory with high speed. Can ignore heat decoys and be remotely launched.",
+    "subsystemTypeInt": 4,
+    "itemClassInt": 0,
+    "subsystemTypeString": "Missile battery",
+    "subsystemTypeStringPlural": "Missile batteries",
+    "subsystemTypeSlug": "missile-battery",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": 1,
+    "subclassTypeString": "ASM",
+    "subclassTypeSlug": "asm",
+    "isAircraftModule": false,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": true,
+    "isAlpha": false,
+    "hidden": true,
+    "allowed": true,
+    "canTargetSlug": [
+        "surface"
+    ],
+    "canTargetString": [
+        "Surface"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 4,
+    "rarityTypeString": "Legendary",
+    "rarityTypeSlug": "legendary",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 2,
+    "tierString": "III",
+    "tierSlug": "3",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "hyunmoo-2c",
+    "icon": "Hyunmoo2b",
+    "transparentImageUrl": "/images/sprites-2024-transparent/Hyunmoo2b.webp?v=8358cb3e",
+    "flagUrl": "/images/flags-4x/Korea_Thumbnail.png",
+    "countryString": "South Korea",
+    "imageUrl": "/sprites-4x/Hyunmoo2b.png",
+    "countrySlug": "south-korea",
+    "compositeSquareImageUrl": "images/subsystem-square-composite/Cruiser_GeobukseonII_Hyunmoo2c.jpeg?v=3c9d59ea",
+    "compositeImageUrl": "images/subsystem-composite/Cruiser_GeobukseonII_Hyunmoo2c.jpeg?v=95366d15",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/Cruiser_GeobukseonII_Hyunmoo2c.jpeg?v=95366d15"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/Cruiser_GeobukseonII_Hyunmoo2c.jpeg?v=3c9d59ea"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/Hyunmoo2b.webp?v=8358cb3e"
+    },
+    "keywords": null,
+    "weapons": [
+        {
+            "id": "Cruiser_GeobukseonII_Hyunmoo2c",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 12,
+                        "formatted": "12"
+                    },
+                    "max": {
+                        "raw": 15.6,
+                        "formatted": "15.6"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 6,
+                        "formatted": "6"
+                    },
+                    "max": {
+                        "raw": 6,
+                        "formatted": "6"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0.25,
+                        "formatted": "0.25"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.25,
+                        "formatted": "0.25"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 16000,
+                        "formatted": "16 000"
+                    },
+                    "max": {
+                        "raw": 20800,
+                        "formatted": "20 800"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 16000,
+                        "formatted": "16 000"
+                    },
+                    "max": {
+                        "raw": 20800,
+                        "formatted": "20 800"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 14,
+                        "formatted": "14"
+                    },
+                    "max": {
+                        "raw": 9.8,
+                        "formatted": "9.8"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 544.2764572,
+                        "formatted": "544.28"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 544.2764572,
+                        "formatted": "544.28"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 15.55075592,
+                        "formatted": "15.55"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 15.55075592,
+                        "formatted": "15.55"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 110,
+                        "formatted": "110"
+                    },
+                    "max": {
+                        "raw": 110,
+                        "formatted": "110"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": 55,
+                        "formatted": "55"
+                    },
+                    "max": {
+                        "raw": 55,
+                        "formatted": "55"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    },
+                    "max": {
+                        "raw": true,
+                        "formatted": "Yes"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 500,
+                        "formatted": "500"
+                    },
+                    "max": {
+                        "raw": 500,
+                        "formatted": "500"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 2,
+                        "formatted": "2"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 2,
+                        "formatted": "2"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 15,
+                        "formatted": "15"
+                    },
+                    "max": {
+                        "raw": 23,
+                        "formatted": "23"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 377704.91803278687,
+                        "formatted": "377 705"
+                    },
+                    "max": {
+                        "raw": 677647.0588235294,
+                        "formatted": "677 647"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 1.25,
+                        "formatted": "1.25"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 1.25,
+                        "formatted": "1.25"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 96000,
+                        "formatted": "96 000"
+                    },
+                    "max": {
+                        "raw": 124800,
+                        "formatted": "124 800"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 1440000,
+                        "formatted": "1 440 000"
+                    },
+                    "max": {
+                        "raw": 1440000,
+                        "formatted": "1 440 000"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 214.75,
+                        "formatted": "214.75"
+                    },
+                    "max": {
+                        "raw": 214.75,
+                        "formatted": "214.75"
+                    }
+                }
+            },
+            "lockTimeMax": 2,
+            "susceptibleToCountermeasuresBoolean": false,
+            "susceptibleToCountermeasuresString": "No",
+            "burstDamageInt": 96000,
+            "burstDamageString": "96 000",
+            "dpm": 377704.91803278687
+        }
+    ],
+    "subsystemTypeStringSecondary": null,
+    "totalDpm": 377704.91803278687,
+    "totalDpmString": "377 705",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 96000,
+                "formatted": "96 000"
+            },
+            "max": {
+                "raw": 124800,
+                "formatted": "124 800"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 1440000,
+                "formatted": "1 440 000"
+            }
+        }
+    },
+    "hash": "6g6x1rke",
+    "url": "hyunmoo-2c-6g6x1rke",
+    "fullUrl": "/modules/missile-battery/hyunmoo-2c-6g6x1rke",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": null,
+    "sellPriceValueString": null,
+    "sellPriceUnitString": null,
+    "sellPriceUnitSlug": null,
+    "i18n": {
+        "name": {
+            "zh-hans": "玄武-2C",
+            "zh-hant": "玄武-2C"
+        },
+        "description": {
+            "zh-hans": "韩国研制的远程反舰导弹。高弹道，高速飞行，可无视热诱，并可远程发射。",
+            "zh-hant": "韓國研發的遠程反艦導彈。高彈道，高速飛行，可無視熱誘，並可遠程發射。",
+            "id": "Rudal anti-kapal jarak jauh yang dikembangkan oleh Korea Selatan. Terbang dengan lintasan tinggi dan kecepatan tinggi. Dapat mengabaikan umpan panas dan diluncurkan secara jarak jauh.",
+            "ru": "Противокорабельная ракета большой дальности, разработанная Южной Кореей. Летит по высокой траектории с большой скоростью. Может игнорировать тепловые ловушки и запускаться дистанционно.",
+            "ko": "대한민국에서 개발한 장거리 대함 미사일. 고고도 궤적으로 빠른 속도로 비행한다. 미사일 기만체 면역에 원격 발사 제어가 가능하다.",
+            "ja": "韓国で開発された長距離対艦ミサイル。高速かつ高高度を飛行し、熱誘導デコイを無視できるほか、遠隔発射にも対応している。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [],
+    "shipsWithSubsystem": [
+        "GeobukseonII"
+    ],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [],
+    "obtainViaString": [],
+    "_obtainVia": [],
+    "addedTimestamp": 1752105601
+}

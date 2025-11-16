@@ -1,0 +1,500 @@
+{
+    "name": "Archer (155 mm)",
+    "id": "Archer",
+    "description": "Swedish fully automated 155 mm cannon with fast projectiles. It has exceptional accuracy with its two-shot burst, and can engage surface targets at long ranges.",
+    "subsystemTypeInt": 1,
+    "itemClassInt": 1,
+    "subsystemTypeString": "Cannon",
+    "subsystemTypeStringPlural": "Cannons",
+    "subsystemTypeSlug": "cannon",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": null,
+    "subclassTypeString": null,
+    "subclassTypeSlug": null,
+    "isAircraftModule": false,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": true,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": false,
+    "isAlpha": false,
+    "hidden": false,
+    "allowed": true,
+    "canTargetSlug": [
+        "surface"
+    ],
+    "canTargetString": [
+        "Surface"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 4,
+    "rarityTypeString": "Legendary",
+    "rarityTypeSlug": "legendary",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 2,
+    "tierString": "III",
+    "tierSlug": "3",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "archer-155-mm",
+    "icon": "Archer",
+    "transparentImageUrl": "/images/sprites-2024-transparent/Archer.webp?v=8ff6d370",
+    "flagUrl": "/images/flags-4x/Swedia_Thumbnail.png",
+    "countryString": "Sweden",
+    "imageUrl": "/sprites-4x/Archer.png",
+    "countrySlug": "sweden",
+    "compositeSquareImageUrl": "images/subsystem-square-composite/Archer.jpeg?v=fd57b5c4",
+    "compositeImageUrl": "images/subsystem-composite/Archer.jpeg?v=8407faa9",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/Archer.jpeg?v=8407faa9"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/Archer.jpeg?v=fd57b5c4"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/Archer.webp?v=8ff6d370"
+    },
+    "keywords": "アーチャー / Арчер / 아처 / лучник",
+    "weapons": [
+        {
+            "id": "Archer",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 12,
+                        "formatted": "12"
+                    },
+                    "max": {
+                        "raw": 15.6,
+                        "formatted": "15.6"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 2,
+                        "formatted": "2"
+                    },
+                    "max": {
+                        "raw": 2,
+                        "formatted": "2"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0.3,
+                        "formatted": "0.3"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.3,
+                        "formatted": "0.3"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": "Automatic [firing type]",
+                        "formatted": "Automatic [firing type]"
+                    },
+                    "max": {
+                        "raw": "Automatic [firing type]",
+                        "formatted": "Automatic [firing type]"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0.2,
+                        "formatted": 20
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0.2,
+                        "formatted": 20
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 16250,
+                        "formatted": "16 250"
+                    },
+                    "max": {
+                        "raw": 21125,
+                        "formatted": "21 125"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 17875,
+                        "formatted": "17 875"
+                    },
+                    "max": {
+                        "raw": 23237.5,
+                        "formatted": "23 238"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 11,
+                        "formatted": "11"
+                    },
+                    "max": {
+                        "raw": 7.7,
+                        "formatted": "7.7"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 1117.71058175,
+                        "formatted": "1 117.71"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 1117.71058175,
+                        "formatted": "1 117.71"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 1117.71058175,
+                        "formatted": "1 117.71"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 1117.71058175,
+                        "formatted": "1 117.71"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 100,
+                        "formatted": "100"
+                    },
+                    "max": {
+                        "raw": 100,
+                        "formatted": "100"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 10,
+                        "formatted": "10"
+                    },
+                    "max": {
+                        "raw": 10,
+                        "formatted": "10"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 189823.00884955752,
+                        "formatted": "189 823"
+                    },
+                    "max": {
+                        "raw": 348562.5,
+                        "formatted": "348 563"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 0.3,
+                        "formatted": "0.3"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.3,
+                        "formatted": "0.3"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 35750,
+                        "formatted": "35 750"
+                    },
+                    "max": {
+                        "raw": 46475,
+                        "formatted": "46 475"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 35750,
+                        "formatted": "35 750"
+                    },
+                    "max": {
+                        "raw": 35750,
+                        "formatted": "35 750"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 0.3,
+                        "formatted": "0.3"
+                    },
+                    "max": {
+                        "raw": 0.3,
+                        "formatted": "0.3"
+                    }
+                }
+            },
+            "lockTimeMax": 0,
+            "susceptibleToCountermeasuresBoolean": false,
+            "susceptibleToCountermeasuresString": "No",
+            "burstDamageInt": 35750,
+            "burstDamageString": "35 750",
+            "dpm": 189823.00884955752
+        }
+    ],
+    "subsystemTypeStringSecondary": null,
+    "totalDpm": 189823.00884955752,
+    "totalDpmString": "189 823",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 35750,
+                "formatted": "35 750"
+            },
+            "max": {
+                "raw": 46475,
+                "formatted": "46 475"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 35750,
+                "formatted": "35 750"
+            }
+        }
+    },
+    "hash": "51ppfmkf",
+    "url": "archer-155-mm-51ppfmkf",
+    "fullUrl": "/modules/cannon/archer-155-mm-51ppfmkf",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": 5000000,
+    "sellPriceValueString": "5 000 000",
+    "sellPriceUnitString": "Dollars",
+    "sellPriceUnitSlug": "dollars",
+    "i18n": {
+        "name": {
+            "zh-hans": "弓箭手(155 mm)",
+            "zh-hant": "弓箭手(155 mm)",
+            "ru": "Archer (155 мм)"
+        },
+        "description": {
+            "zh-hans": "瑞典全自动155毫米火炮，配备高速弹药。其两发连射精度极高，能够远距离打击水面目标。",
+            "zh-hant": "瑞典全自動155毫米火砲，配備高速彈藥。其兩發連射精度極高，能夠遠距離打擊水面目標。",
+            "id": "Meriam otomatis sepenuhnya 155 mm buatan Swedia dengan proyektil cepat. Memiliki akurasi luar biasa dengan tembakan dua peluru, dan dapat menyerang target permukaan pada jarak jauh.",
+            "ru": "Шведская полностью автоматизированная 155-мм пушка с высокоскоростными снарядами. Обладает исключительной точностью стрельбы залпом из двух выстрелов и может поражать надводные цели на больших дистанциях.",
+            "ko": "스웨덴산 완전 자동 155mm 포로, 고속 발사체를 사용한다. 2발 연속 사격을 하며 뛰어난 정확도를 자랑하고, 장거리에서 지상 목표물을 공격할 수 있다.",
+            "ja": "スウェーデン製の完全自動155mm砲。高速弾を使用し、二連射バーストによる卓越した命中精度を誇る。長距離から水上目標を攻撃可能な高性能火砲である。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [],
+    "shipsWithSubsystem": [],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [
+        "gacha"
+    ],
+    "obtainViaString": [
+        "Gacha"
+    ],
+    "_obtainVia": [],
+    "addedTimestamp": 1759276801
+}

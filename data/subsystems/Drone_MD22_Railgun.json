@@ -1,0 +1,498 @@
+{
+    "name": "MD-R-22 (45 mm)",
+    "id": "Drone_MD22_Railgun",
+    "description": "A compact Chinese railgun developed for the MD-22. Leveraging the carrier vehicle's flight characteristics, this railgun can engage air and surface targets from long distances.",
+    "subsystemTypeInt": 1,
+    "itemClassInt": 1,
+    "subsystemTypeString": "Cannon",
+    "subsystemTypeStringPlural": "Cannons",
+    "subsystemTypeSlug": "cannon",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": null,
+    "subclassTypeString": null,
+    "subclassTypeSlug": null,
+    "isAircraftModule": true,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": true,
+    "isAlpha": false,
+    "hidden": true,
+    "allowed": false,
+    "canTargetSlug": [
+        "surface",
+        "air"
+    ],
+    "canTargetString": [
+        "Surface",
+        "Air"
+    ],
+    "hasInfiniteAmmo": true,
+    "rarityTypeInt": 2,
+    "rarityTypeString": "Rare",
+    "rarityTypeSlug": "rare",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 2,
+    "tierString": "III",
+    "tierSlug": "3",
+    "controlTypeInt": 1,
+    "controlTypeString": "Manual",
+    "controlTypeSlug": "manual",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "md-r-22-45-mm",
+    "icon": "FH97ARailgun",
+    "transparentImageUrl": "/images/sprites-2024-transparent/FH97ARailgun.webp?v=c7abce01",
+    "flagUrl": "",
+    "countryString": null,
+    "imageUrl": "/sprites-4x/FH97ARailgun.png",
+    "countrySlug": null,
+    "compositeSquareImageUrl": "images/subsystem-square-composite/Drone_MD22_Railgun.jpeg?v=25d45770",
+    "compositeImageUrl": "images/subsystem-composite/Drone_MD22_Railgun.jpeg?v=67a87dd4",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/Drone_MD22_Railgun.jpeg?v=67a87dd4"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/Drone_MD22_Railgun.jpeg?v=25d45770"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/FH97ARailgun.webp?v=c7abce01"
+    },
+    "keywords": null,
+    "weapons": [
+        {
+            "id": "Drone_MD22_Railgun",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 5.333333333333332,
+                        "formatted": "5.33"
+                    },
+                    "max": {
+                        "raw": 5.333333333333332,
+                        "formatted": "5.33"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 6,
+                        "formatted": "6"
+                    },
+                    "max": {
+                        "raw": 6,
+                        "formatted": "6"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0.35,
+                        "formatted": "0.35"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.35,
+                        "formatted": "0.35"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": "Semi-automatic",
+                        "formatted": "Semi-automatic"
+                    },
+                    "max": {
+                        "raw": "Semi-automatic",
+                        "formatted": "Semi-automatic"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0.2,
+                        "formatted": 20
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0.2,
+                        "formatted": 20
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 3000,
+                        "formatted": "3 000"
+                    },
+                    "max": {
+                        "raw": 3000,
+                        "formatted": "3 000"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 3300,
+                        "formatted": "3 300"
+                    },
+                    "max": {
+                        "raw": 3300,
+                        "formatted": "3 300"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 10,
+                        "formatted": "10"
+                    },
+                    "max": {
+                        "raw": 10,
+                        "formatted": "10"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 874.7300205,
+                        "formatted": "874.73"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 874.7300205,
+                        "formatted": "874.73"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 874.7300205,
+                        "formatted": "874.73"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 874.7300205,
+                        "formatted": "874.73"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 100,
+                        "formatted": "100"
+                    },
+                    "max": {
+                        "raw": 100,
+                        "formatted": "100"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 70,
+                        "formatted": "70"
+                    },
+                    "max": {
+                        "raw": 70,
+                        "formatted": "70"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 98181.81818181819,
+                        "formatted": "98 182"
+                    },
+                    "max": {
+                        "raw": 98181.81818181819,
+                        "formatted": "98 182"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 2.0999999999999996,
+                        "formatted": "2.1"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 2.0999999999999996,
+                        "formatted": "2.1"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 19800,
+                        "formatted": "19 800"
+                    },
+                    "max": {
+                        "raw": 19800,
+                        "formatted": "19 800"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 19800,
+                        "formatted": "19 800"
+                    },
+                    "max": {
+                        "raw": 19800,
+                        "formatted": "19 800"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 2.0999999999999996,
+                        "formatted": "2.1"
+                    },
+                    "max": {
+                        "raw": 2.0999999999999996,
+                        "formatted": "2.1"
+                    }
+                }
+            },
+            "lockTimeMax": 0,
+            "susceptibleToCountermeasuresBoolean": false,
+            "susceptibleToCountermeasuresString": "No",
+            "burstDamageInt": 19800,
+            "burstDamageString": "19 800",
+            "dpm": 98181.81818181819
+        }
+    ],
+    "subsystemTypeStringSecondary": "Cannon",
+    "totalDpm": 98181.81818181819,
+    "totalDpmString": "98 182",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 19800,
+                "formatted": "19 800"
+            },
+            "max": {
+                "raw": 19800,
+                "formatted": "19 800"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 19800,
+                "formatted": "19 800"
+            }
+        }
+    },
+    "hash": "4mxmp2bt",
+    "url": "md-r-22-45-mm-4mxmp2bt",
+    "fullUrl": "/modules/cannon/md-r-22-45-mm-4mxmp2bt",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": null,
+    "sellPriceValueString": null,
+    "sellPriceUnitString": null,
+    "sellPriceUnitSlug": null,
+    "i18n": {
+        "description": {
+            "zh-hans": "*虚构架空设定：中国为鸣镝-22研制的紧凑型轨道炮。受益于载机的飞行性能，该型轨道炮可以从远距离攻击空中及水面目标。",
+            "zh-hant": "*虛構設定：中國為鳴鏑-22研發的緊湊型電磁砲。受惠於載機的飛行性能，此型電磁砲可從遠距離攻擊空中及水面目標。",
+            "id": "Railgun compact Tiongkok yang dikembangkan untuk MD-22. Memanfaatkan karakteristik penerbangan kendaraan pengangkut, railgun ini dapat menyerang target udara dan permukaan dari jarak jauh.",
+            "ru": "Компактный китайский рельсотрон, разработанный для MD-22. Благодаря летным особенностям машины-носителя этот рельсотрон может атаковать воздушные и надводные цели с большого расстояния.",
+            "ko": "MD-22에 탑재하기 위해 개발된 중국의 소형 레일건. 모체 항공기의 비행 특성을 활용하여 장거리에서 공중 및 수상 표적을 공격 가능.",
+            "ja": "MD-22向けに開発された中国製のコンパクトなレールガン。キャリア機の飛行特性を活かし、空中および地上の目標に対して長距離から攻撃が可能。"
+        },
+        "name": {
+            "ru": "MD-R-22 (45 мм)"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [
+        "MD22"
+    ],
+    "shipsWithSubsystem": [],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [],
+    "obtainViaString": [],
+    "_obtainVia": [],
+    "addedTimestamp": 1738368001
+}

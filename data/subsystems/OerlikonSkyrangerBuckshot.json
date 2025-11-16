@@ -1,0 +1,504 @@
+{
+    "name": "Oerlikon Skyranger Buckshot",
+    "id": "OerlikonSkyrangerBuckshot",
+    "description": "A Swiss revolver-type anti-aircraft autocannon, optimized to use airburst rounds. The autocannon shots clouds of sub-projectiles just ahead of a flying target, which allows it to cover big aerial space with barrage fire. Can engage all types of aerial targets at short ranges.",
+    "subsystemTypeInt": 1,
+    "itemClassInt": 9,
+    "subsystemTypeString": "Autocannon",
+    "subsystemTypeStringPlural": "Autocannons",
+    "subsystemTypeSlug": "autocannon",
+    "isAircraft": false,
+    "isUuv": false,
+    "subclassTypeInt": null,
+    "subclassTypeString": null,
+    "subclassTypeSlug": null,
+    "isAircraftModule": false,
+    "isUvModule": false,
+    "isNew": false,
+    "isBattlePass": false,
+    "obtainViaShop": false,
+    "obtainViaMarket": false,
+    "obtainViaTimeLimitedEvent": false,
+    "obtainViaGacha": false,
+    "obtainViaBundle": false,
+    "obtainViaLeaderboard": false,
+    "obtainViaCommunityGoal": false,
+    "obtainViaEventPass": false,
+    "timeLimitedEventDate": null,
+    "isLockedOnlyItem": false,
+    "isAlpha": false,
+    "hidden": false,
+    "allowed": true,
+    "canTargetSlug": [
+        "air"
+    ],
+    "canTargetString": [
+        "Air"
+    ],
+    "hasInfiniteAmmo": false,
+    "rarityTypeInt": 4,
+    "rarityTypeString": "Legendary",
+    "rarityTypeSlug": "legendary",
+    "requiredPlayerRarityTypeInt": 0,
+    "requiredPlayerRarityTypeSlug": null,
+    "requiredPlayerRarityTypeString": "–",
+    "levelInt": 1,
+    "tierInt": 2,
+    "tierString": "III",
+    "tierSlug": "3",
+    "controlTypeInt": 0,
+    "controlTypeString": "Automatic",
+    "controlTypeSlug": "automatic",
+    "underwaterLaunch": false,
+    "underwaterLaunchString": "No",
+    "slug": "oerlikon-skyranger-buckshot",
+    "icon": "OerlikonMillenium",
+    "transparentImageUrl": "/images/sprites-2024-transparent/OerlikonMillenium.webp?v=70969676",
+    "flagUrl": "/images/flags-4x/Switzerland_Thumbnail.png",
+    "countryString": "Switzerland",
+    "imageUrl": "/sprites-4x/OerlikonMillenium.png",
+    "countrySlug": "switzerland",
+    "compositeSquareImageUrl": "images/subsystem-square-composite/OerlikonSkyrangerBuckshot.jpeg?v=40cd0595",
+    "compositeImageUrl": "images/subsystem-composite/OerlikonSkyrangerBuckshot.jpeg?v=6d78b8b7",
+    "responsiveCompositeImageUrl": {
+        "jpeg": {
+            "1020": "/images/subsystem-composite/OerlikonSkyrangerBuckshot.jpeg?v=6d78b8b7"
+        }
+    },
+    "responsiveCompositeSquareImageUrl": {
+        "jpeg": {
+            "700": "/images/subsystem-square-composite/OerlikonSkyrangerBuckshot.jpeg?v=40cd0595"
+        }
+    },
+    "smallImageUrl": {
+        "518": "/images/sprites-2024-transparent/OerlikonMillenium.webp?v=70969676"
+    },
+    "keywords": null,
+    "weapons": [
+        {
+            "id": "OerlikonSkyrangerBuckshot",
+            "stats": {
+                "weaponFireRange": {
+                    "base": {
+                        "raw": 2.5,
+                        "formatted": "2.5"
+                    },
+                    "max": {
+                        "raw": 3.25,
+                        "formatted": "3.25"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    }
+                },
+                "weaponLaunchCount": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "weaponFireCount": {
+                    "base": {
+                        "raw": 10,
+                        "formatted": "10"
+                    },
+                    "max": {
+                        "raw": 10,
+                        "formatted": "10"
+                    }
+                },
+                "weaponClipSize": {
+                    "base": {
+                        "raw": 25,
+                        "formatted": "25"
+                    },
+                    "max": {
+                        "raw": 25,
+                        "formatted": "25"
+                    }
+                },
+                "weaponLaunchDelayMax": {
+                    "base": {
+                        "raw": 0.2,
+                        "formatted": "0.2"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0.2,
+                        "formatted": "0.2"
+                    }
+                },
+                "firingType": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "weaponPreparingToFireDelayMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "weaponFireRate": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "criticalDamageChance": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "%"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "hasAoeDamage": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "aoeDamage": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "aoeDamageRadius": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "km"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "projectileDamage": {
+                    "base": {
+                        "raw": 75,
+                        "formatted": "75"
+                    },
+                    "max": {
+                        "raw": 97.5,
+                        "formatted": "98"
+                    }
+                },
+                "projectileDamageWithCriticalDamage": {
+                    "base": {
+                        "raw": 75,
+                        "formatted": "75"
+                    },
+                    "max": {
+                        "raw": 97.5,
+                        "formatted": "98"
+                    }
+                },
+                "weaponReload": {
+                    "base": {
+                        "raw": 7,
+                        "formatted": "7"
+                    },
+                    "max": {
+                        "raw": 4.9,
+                        "formatted": "4.9"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    }
+                },
+                "projectileSpeed": {
+                    "base": {
+                        "raw": 728.94168375,
+                        "formatted": "728.94"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 728.94168375,
+                        "formatted": "728.94"
+                    }
+                },
+                "projectileStartSpeed": {
+                    "base": {
+                        "raw": 728.94168375,
+                        "formatted": "728.94"
+                    },
+                    "unit": {
+                        "raw": "knots"
+                    },
+                    "max": {
+                        "raw": 728.94168375,
+                        "formatted": "728.94"
+                    }
+                },
+                "projectileAcceleration": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "projectileHealth": {
+                    "base": {
+                        "raw": null,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": null,
+                        "formatted": "–"
+                    }
+                },
+                "bulletGuidance": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "accuracy": {
+                    "base": {
+                        "raw": 30,
+                        "formatted": "30"
+                    },
+                    "max": {
+                        "raw": 30,
+                        "formatted": "30"
+                    }
+                },
+                "recoil": {
+                    "base": {
+                        "raw": 10,
+                        "formatted": "10"
+                    },
+                    "max": {
+                        "raw": 10,
+                        "formatted": "10"
+                    }
+                },
+                "projectileSpread": {
+                    "base": {
+                        "raw": 1,
+                        "formatted": "1"
+                    },
+                    "max": {
+                        "raw": 1,
+                        "formatted": "1"
+                    }
+                },
+                "lockTimeMax": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "0"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "0"
+                    }
+                },
+                "susceptibleToCountermeasures": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "projectileRicochet": {
+                    "base": {
+                        "raw": false,
+                        "formatted": "No"
+                    },
+                    "max": {
+                        "raw": false,
+                        "formatted": "No"
+                    }
+                },
+                "ammoCount": {
+                    "base": {
+                        "raw": 0,
+                        "formatted": "–"
+                    },
+                    "max": {
+                        "raw": 0,
+                        "formatted": "–"
+                    }
+                },
+                "dpm": {
+                    "base": {
+                        "raw": 93750,
+                        "formatted": "93 750"
+                    },
+                    "max": {
+                        "raw": 147727.2727272727,
+                        "formatted": "147 727"
+                    }
+                },
+                "burstLength": {
+                    "base": {
+                        "raw": 5,
+                        "formatted": "5"
+                    },
+                    "unit": {
+                        "raw": "s"
+                    },
+                    "max": {
+                        "raw": 5,
+                        "formatted": "5"
+                    }
+                },
+                "burstDamage": {
+                    "base": {
+                        "raw": 18750,
+                        "formatted": "18 750"
+                    },
+                    "max": {
+                        "raw": 24375,
+                        "formatted": "24 375"
+                    }
+                },
+                "totalDamage": {
+                    "base": {
+                        "raw": 18750,
+                        "formatted": "18 750"
+                    },
+                    "max": {
+                        "raw": 18750,
+                        "formatted": "18 750"
+                    }
+                },
+                "attackLength": {
+                    "base": {
+                        "raw": 5,
+                        "formatted": "5"
+                    },
+                    "max": {
+                        "raw": 5,
+                        "formatted": "5"
+                    }
+                }
+            },
+            "lockTimeMax": 0,
+            "susceptibleToCountermeasuresBoolean": false,
+            "susceptibleToCountermeasuresString": "No",
+            "burstDamageInt": 18750,
+            "burstDamageString": "18 750",
+            "dpm": 93750
+        }
+    ],
+    "subsystemTypeStringSecondary": null,
+    "totalDpm": 93750,
+    "totalDpmString": "93 750",
+    "stats": {
+        "totalBurstDamage": {
+            "base": {
+                "raw": 18750,
+                "formatted": "18 750"
+            },
+            "max": {
+                "raw": 24375,
+                "formatted": "24 375"
+            }
+        },
+        "totalDamage": {
+            "base": {
+                "raw": 18750,
+                "formatted": "18 750"
+            }
+        }
+    },
+    "hash": "7topxh8r",
+    "url": "oerlikon-skyranger-buckshot-7topxh8r",
+    "fullUrl": "/modules/autocannon/oerlikon-skyranger-buckshot-7topxh8r",
+    "priceValueInt": null,
+    "priceValueString": null,
+    "priceUnitSlug": null,
+    "priceUnitString": null,
+    "sellPriceValueInt": 5000000,
+    "sellPriceValueString": "5 000 000",
+    "sellPriceUnitString": "Dollars",
+    "sellPriceUnitSlug": "dollars",
+    "i18n": {
+        "name": {
+            "zh-hans": "天空游侠(霰弹)",
+            "zh-hant": "天空遊騎兵(霰彈)"
+        },
+        "description": {
+            "zh-hans": "瑞士转轮式防空自动炮，经过改进后可发射空爆弹药。该自动炮能够向空中目标发射弹幕，利用弹幕火力覆盖大片空域。该炮可在近距离攻击所有类型的空中目标。",
+            "zh-hant": "瑞士人轉輪式防空自動砲，經過改良後可發射空爆彈。該自動砲能夠向空中目標發射彈幕，並利用彈幕火力覆蓋大片空域。此砲可在近距離攻擊所有類型的空中目標。",
+            "id": "Meriam otomatis anti-pesawat tipe revolver Swiss, dioptimalkan untuk menggunakan peluru airburst. Meriam otomatis ini menembakkan awan sub-proyektil tepat di depan target terbang yang memungkinkannya untuk menutupi ruang udara yang luas dengan tembakan beruntun. Dapat menyerang semua jenis target udara dalam jarak pendek.",
+            "ru": "Швейцарская зенитная автопушка револьверного типа, оптимизированная под снаряды с воздушным подрывом. Кучно стреляет субснарядами прямо перед летящей целью, что позволяет ей покрывать большое воздушное пространство заградительным огнём. Поражает все типы воздушных целей на коротких дистанциях.",
+            "ko": "스위스 리볼버형 대공 기관포, 공중 폭발 탄환 사용에 최적화된 무기. 이 기관포는 비행 목표물 앞에서 다수의 자탄이 퍼지도록 발사하여 광범위한 공간을 포격으로 커버한다. 짧은 거리에서 모든 종류의 공중 목표물을 타격할 수 있다.",
+            "ja": "スイス製のリボルバー式対空オートキャノンで、エアバースト弾（空中炸裂弾）に最適化されています。オートキャノンの弾は、飛行中の目標の前方で複数のサブ弾を含んだ弾幕を発射し、広い空域をカバーします。これにより、近距離であらゆる種類の空中目標を攻撃することができます。"
+        }
+    },
+    "purchaseCurrencySlug": "dollars",
+    "aircraftWithSubsystem": [],
+    "shipsWithSubsystem": [],
+    "uuvsWithSubsystem": [],
+    "obtainViaBattlePass": false,
+    "obtainViaSlug": [
+        "ranked-store"
+    ],
+    "obtainViaString": [
+        "Ranked Store"
+    ],
+    "_obtainVia": [
+        {
+            "slug": "ranked-store",
+            "string": "Ranked Store"
+        }
+    ],
+    "addedTimestamp": 1746057601
+}
