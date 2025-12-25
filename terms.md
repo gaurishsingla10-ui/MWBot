@@ -2,7 +2,7 @@
 
 Last updated: December 2025
 
-By using the MW Stats Bot (“the Bot”), you agree to these Terms of Service.
+By using the 𝕄𝕎 𝕀ℕ𝕋𝔼𝕃-𝕏 Bot (“the Bot”), you agree to these Terms of Service.
 
 ## Usage
 - The Bot provides in-game statistics and informational content.
