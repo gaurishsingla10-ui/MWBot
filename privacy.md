@@ -2,7 +2,7 @@
 
 Last updated: December 2025
 
-MW Stats Bot respects your privacy.
+𝕄𝕎 𝕀ℕ𝕋𝔼𝕃-𝕏 respects your privacy.
 
 ## Data We Collect
 - Discord User ID (only when required for command execution)
